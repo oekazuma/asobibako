@@ -19,7 +19,7 @@
     "vitals": "svelte-vitals .",
     "verify": "pnpm lint && pnpm check && pnpm test:run && pnpm vitals && pnpm build"
   },
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.14.0",
   "devEngines": {
     "runtime": {
       "name": "node",
