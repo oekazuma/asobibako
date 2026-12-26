@@ -77,7 +77,7 @@ describe('Buttons', () => {
     const app = mount(Buttons, { target, props: { play, onquit: () => {} } });
     flushSync();
     expect(labels(target)).toEqual(['上がる', '下がる', '張り付き解除', 'ポーズ', 'ペイントモード']);
-    const up = target.querySelectorAll('.column button')[0];
+    const up = target.querySelector('.column button')!;
     // Svelte は pointerdown を根元でまとめて受けるので、泡立てて送る
     up.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
     expect(play.held.up).toBe(true);

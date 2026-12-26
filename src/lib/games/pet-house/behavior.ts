@@ -984,8 +984,7 @@ function toPerch(a: Actor, c: Ctx, dt: number, speed: number) {
     if (!steer(a, { x: to.x, z: p.z + p.d + REACH }, speed, dt, c.world.layout)) return;
     return startHop(a, { ...to, y: p.y }, p.id);
   }
-  if (!steer(a, to, WALK.cat * 0.6, dt, c.world.layout, 0.05)) return;
-  if (!faceThen(a, angleTo(a, c.camera), dt)) return;
+  if (!steer(a, to, WALK.cat * 0.6, dt, c.world.layout, 0.05) || !faceThen(a, angleTo(a, c.camera), dt)) return;
   a.mode = 'idle';
   a.gaze = null;
   if (seat.then === 'sleep') return fallAsleep(a, c);

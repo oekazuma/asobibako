@@ -81,8 +81,7 @@ function spawn(state: GameState, rand: () => number) {
 /** 自分の陣地にある爆弾に指が触れていればつかむ。飛んでくる途中でも受け止められる */
 export function tryCatch(state: GameState, player: Player, fx: number, fy: number): boolean {
   const bomb = state.bomb;
-  if (!bomb || bomb.heldBy !== null || state.winner !== null) return false;
-  if (sideOf(bomb.y) !== player) return false;
+  if (!bomb || bomb.heldBy !== null || state.winner !== null || sideOf(bomb.y) !== player) return false;
   const dx = (fx - bomb.x) * state.aspect;
   const dy = fy - bomb.y;
   if (dx * dx + dy * dy > CATCH_R * CATCH_R) return false;

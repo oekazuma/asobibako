@@ -19,10 +19,12 @@ const unicornRules = [
   'no-conflicting-constraints',
   'no-constant-zero-expression',
   'no-double-comparison',
+  'no-duplicate-if-branches',
   'no-duplicate-logical-operands',
   'no-duplicate-set-values',
   'no-impossible-length-comparison',
   'no-incomplete-accessor-override',
+  'no-incorrect-query-selector',
   'no-ineffective-csp-directives',
   'no-invalid-boolean-attribute-value',
   'no-invalid-character-comparison',
@@ -45,6 +47,7 @@ const unicornRules = [
   'no-repeated-call-wrappers',
   'no-selector-as-dom-name',
   'no-shorthand-property-overrides',
+  'no-subtraction-comparison',
   'no-uncalled-method',
   'no-unnecessary-boolean-comparison',
   'no-unnecessary-string-trim',
@@ -53,12 +56,15 @@ const unicornRules = [
   'no-unused-builtin-method-return',
   'no-unused-iterator-helper',
   'no-url-in-search-params',
+  'no-useless-boolean-cast',
+  'no-useless-coercion',
   'no-useless-compound-assignment',
   'no-useless-continue',
   'no-useless-delete-check',
   'no-useless-logical-operand',
   'no-useless-set-construction',
   'no-using-resource-escape',
+  'prefer-combined-guards',
   'prefer-json-import',
   'prefer-literal-ascii',
   'prefer-promise-static-methods',
@@ -101,7 +107,9 @@ export default ts.config(
       'svelte/html-quotes': 'error',
       'svelte/spaced-html-comment': 'error',
       'svelte/valid-compile': ['error', { ignoreWarnings: true }],
-      'svelte/require-optimized-style-attribute': 'error'
+      'svelte/require-optimized-style-attribute': 'error',
+      // viewBox に {…} を埋め込むと markuplint が文字のまま読んで落ちるので、スクリプトで組み立てて {viewBox} で渡す
+      'svelte/prefer-attribute-interpolation': 'error'
     }
   },
   {

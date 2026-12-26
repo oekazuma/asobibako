@@ -991,9 +991,8 @@ export function hurtPlayer(w: World, raw: number, from: Hurt = 'touch'): void {
 
 export function step(w: World, input: { x: number; y: number }, dt: number): void {
   w.events.length = 0;
-  if (w.over || anyPending(w) || anyChest(w)) return;
-  // 連携の技の前の止めは World の中で持つので、親の画面も子の画面も同じだけ止まる
-  if (stepLink(w, dt)) return;
+  // 連携の技の前の止め（stepLink）は World の中で持つので、親の画面も子の画面も同じだけ止まる
+  if (w.over || anyPending(w) || anyChest(w) || stepLink(w, dt)) return;
   w.time += dt;
   if (w.time >= w.stage.length) {
     for (const e of w.enemies) {

@@ -25,8 +25,7 @@
 
   function add(x: number, y: number) {
     // 描く時間が終わっても指を置いたままだと、自分の絵にだけ線が足されてほかの人の絵と食い違う
-    if (!pen) return;
-    if (Math.hypot(x - last[0], y - last[1]) < 0.003) return;
+    if (!pen || Math.hypot(x - last[0], y - last[1]) < 0.003) return;
     last = [x, y];
     pending.push(snap(x), snap(y));
   }

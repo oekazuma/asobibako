@@ -667,13 +667,12 @@ export function hits(w: World, dt: number): void {
       f.alive = false;
       continue;
     }
-    if (f.kind === 'ring' && f.age > 0 && f.age - dt <= 0) ringBolts(w, f);
+    if (f.kind === 'ring' && f.age > 0 && f.age <= dt) ringBolts(w, f);
     if (f.kind !== 'ring' || f.age < 0) continue;
     const r = (f.age / f.life) * f.r;
     for (const j of within(w, f.x, f.y, r + 6, targets)) {
       const e = w.enemies[j];
-      if (e.hit[f.slot] >= f.born) continue;
-      if (Math.hypot(e.x - f.x, e.y - f.y) < r - 6 - e.def.r) continue;
+      if (e.hit[f.slot] >= f.born || Math.hypot(e.x - f.x, e.y - f.y) < r - 6 - e.def.r) continue;
       e.hit[f.slot] = w.time;
       strike(w, j, f.dmg, f.x, f.y, f.knock, f.slot);
     }

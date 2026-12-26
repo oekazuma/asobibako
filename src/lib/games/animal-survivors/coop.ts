@@ -262,7 +262,6 @@ export class CoopHost {
     const w = this.#w;
     const h = w?.heroes[1];
     if (!w || !h || h.gone) return;
-    if (!h) return;
     const m = this.#moves.at(now, MOVE_DELAY_MS);
     if (m && !h.down) {
       const p = h.player;

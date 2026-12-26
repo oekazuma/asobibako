@@ -2,6 +2,8 @@
   import type { Figure } from './types';
 
   let { fig }: { fig: Figure } = $props();
+
+  const viewBox = $derived(`0 0 ${fig.w} ${fig.h}`);
 </script>
 
 <!-- 部品の中身は snippet で入れ子にたどる。svg の中にコンポーネントを置くと markuplint が中身の規則で止めるため -->
@@ -16,7 +18,7 @@
   {/each}
 {/snippet}
 
-<svg viewBox={`0 0 ${fig.w} ${fig.h}`} aria-hidden="true">{@render draw(fig.s)}</svg>
+<svg {viewBox} aria-hidden="true">{@render draw(fig.s)}</svg>
 
 <style>
   svg {

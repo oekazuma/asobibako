@@ -81,8 +81,7 @@ export function closeGaps(mask: Uint8Array, w: number, h: number, reach: number)
     return x > 0 && y > 0 && x < w - 1 && y < h - 1;
   };
   for (let i = 0; i < skel.length; i++) {
-    if (!skel[i] || !inside(i)) continue;
-    if (near.reduce((n, d) => n + skel[i + d], 0) !== 1) continue;
+    if (!skel[i] || !inside(i) || near.reduce((n, d) => n + skel[i + d], 0) !== 1) continue;
     // 自分の線をたどった所は、つなぐ先から外す（曲がった自分の続きにつながないため）
     const own = new Set([i]);
     let ring = [i];
@@ -113,8 +112,7 @@ export function closeGaps(mask: Uint8Array, w: number, h: number, reach: number)
         const [x, y] = [ex + dx, ey + dy];
         if (x < 0 || y < 0 || x >= w || y >= h) continue;
         const j = y * w + x;
-        if (!skel[j] || own.has(j)) continue;
-        if ((dx * ux + dy * uy) / d < AHEAD) continue;
+        if (!skel[j] || own.has(j) || (dx * ux + dy * uy) / d < AHEAD) continue;
         best = j;
         bestD = d;
       }

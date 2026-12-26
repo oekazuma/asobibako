@@ -26,6 +26,7 @@
   onDestroy(() => clearTimeout(timer));
 
   const n = $derived(p.cols * p.rows);
+  const viewBox = $derived(`0 0 ${p.cols} ${p.rows}`);
   const index = (q: { x: number; y: number }) => q.y * p.cols + q.x;
   /** ます目 → その点を持つ組 */
   const ends = $derived(new Map(p.pairs.flatMap((pr, i) => [[index(pr.a), i] as const, [index(pr.b), i] as const])));
@@ -107,7 +108,7 @@
   {#each { length: n }, c (c)}
     <span class="cell" class:blocked={p.blocked?.includes(c)} class:hole={p.fill && !covered.has(c)}></span>
   {/each}
-  <svg viewBox={`0 0 ${p.cols} ${p.rows}`} aria-hidden="true">
+  <svg {viewBox} aria-hidden="true">
     {#each p.pairs as pair, i (pair)}
       <polyline points={paths[i].map(center).join(' ')} stroke={pair.color} class:joined={joined(p, paths, i)} />
       {#each [pair.a, pair.b] as q (q)}

@@ -120,8 +120,7 @@ export class HiderBrain {
   step(ctx: Ctx, dt: number): void {
     this.painting = false;
     const senses = ctx.senses;
-    if (ctx.view.phase !== 'hide' || this.done || !senses) return;
-    if ((this.#wait -= dt) > 0) return;
+    if (ctx.view.phase !== 'hide' || this.done || !senses || (this.#wait -= dt) > 0) return;
     if (!this.#plan) {
       // 3D の体がまだこの場所に無い（縦持ちで描くのを止めている・体が届いたばかり）なら、次のコマに聞き直す
       const points = senses.surface(ctx.me, this.me(ctx.now), this.spot.scale ?? 1);
