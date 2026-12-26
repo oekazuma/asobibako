@@ -27,6 +27,9 @@
       "onFail": "download"
     }
   },
+  "browserslist": [
+    "iOS >= 18"
+  ],
   "devDependencies": {
     "@eslint/compat": "catalog:",
     "@eslint/js": "catalog:",
@@ -38,9 +41,12 @@
     "@sveltejs/vite-plugin-svelte": "catalog:",
     "@types/node": "catalog:",
     "@types/three": "catalog:",
+    "@vitest/eslint-plugin": "catalog:",
     "eslint": "catalog:",
     "eslint-config-prettier": "catalog:",
+    "eslint-plugin-compat": "catalog:",
     "eslint-plugin-svelte": "catalog:",
+    "eslint-plugin-unicorn": "catalog:",
     "globals": "catalog:",
     "happy-dom": "catalog:",
     "markuplint": "catalog:",
