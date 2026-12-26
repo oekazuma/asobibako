@@ -94,8 +94,15 @@ export function updateLava(w: World, dt: number): void {
     const hit = POOL_HIT * w.stage.toughness(w.time);
     for (let i = 0; i < w.enemies.length; i++) {
       const e = w.enemies[i];
-      if (!e.alive || e.def.boss || e.def.prop || e.def.part || e.def.metal) continue;
-      if ((e.x - l.x) ** 2 + (e.y - l.y) ** 2 >= (l.r + e.def.r) ** 2) continue;
+      if (
+        !e.alive ||
+        e.def.boss ||
+        e.def.prop ||
+        e.def.part ||
+        e.def.metal ||
+        (e.x - l.x) ** 2 + (e.y - l.y) ** 2 >= (l.r + e.def.r) ** 2
+      )
+        continue;
       damageEnemy(w, i, hit, 0, 0);
       if (!e.alive) w.lavaKills += 1;
     }

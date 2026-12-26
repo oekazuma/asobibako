@@ -55,8 +55,7 @@ export class Gestures {
   up(id: number, x: number, y: number, t: number): void {
     const touch = this.#touches.get(id);
     this.#touches.delete(id);
-    if (!touch || touch.done) return;
-    if (this.#swiped(touch, x, y)) return;
+    if (!touch || touch.done || this.#swiped(touch, x, y)) return;
     if (t - touch.t0 < TAP_MS) this.#emit(touch.side, { kind: 'tap' });
   }
 

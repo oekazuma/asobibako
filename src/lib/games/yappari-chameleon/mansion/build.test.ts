@@ -65,7 +65,7 @@ describe('組み立てた屋敷', () => {
     const canvases = new Set(
       materials()
         .map((m) => (m as THREE.MeshStandardMaterial).map?.image as { width: number; height: number } | undefined)
-        .filter((c) => !!c)
+        .filter(Boolean)
     );
     const bytes = [...canvases].reduce((n, c) => n + c!.width * c!.height * 4, 0);
     expect(bytes).toBeLessThanOrEqual(32e6);
@@ -139,7 +139,7 @@ describe('キッチンの肉の棚', () => {
     const rack = piece({ kind: 'meat-rack', at: [-20.75, 0, 10], turn: 1 });
     rack.updateMatrixWorld(true);
     // 棚の中で模様を持つのは霜降りの肉だけ
-    const lumps = meshes(rack).filter((m) => !!(m.material as THREE.MeshStandardMaterial).map);
+    const lumps = meshes(rack).filter((m) => (m.material as THREE.MeshStandardMaterial).map);
     const tops = [0.15, 0.7, 1.25].map((y) => y + 0.0125);
     const counts = tops.map(() => 0);
     for (const m of lumps) {

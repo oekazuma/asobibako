@@ -168,8 +168,14 @@ export class Bot {
   /** 増え鬼で見つかったら、人の子と同じく破片が消える間をおいて、隠れていた場所から探し始める */
   #turn(dt: number) {
     const m = this.match;
-    if (!this.hider || !m.found() || m.view.settings.mode !== 'infect' || m.role !== 'hunter') return;
-    if ((this.#broken += dt) < SHATTER_SECS) return;
+    if (
+      !this.hider ||
+      !m.found() ||
+      m.view.settings.mode !== 'infect' ||
+      m.role !== 'hunter' ||
+      (this.#broken += dt) < SHATTER_SECS
+    )
+      return;
     const spot = this.hider.spot;
     this.hunter = new HunterBrain(turnAt(spot, this.level), spot.yaw, SKILLS[this.strength], this.#index, this.#rand);
     // 人の子と同じく白い体のハンターになる。列を空にしたことを送らないと、ほかの端末の体に塗りが残る

@@ -407,8 +407,11 @@ function hives(rng: Rng, n: number, layout: Layout): Point[] {
       : layout.side && out.length > 0
         ? rng.range(0.25, 1.15)
         : rng.range(0.12, 0.32);
-    if (layout.pets.some((d) => Math.hypot(d.x - x, d.y - y) < 0.3)) continue;
-    if (out.some((h) => Math.hypot(h.x - x, h.y - y) < 0.2)) continue;
+    if (
+      layout.pets.some((d) => Math.hypot(d.x - x, d.y - y) < 0.3) ||
+      out.some((h) => Math.hypot(h.x - x, h.y - y) < 0.2)
+    )
+      continue;
     out.push({ x, y });
   }
   return out;

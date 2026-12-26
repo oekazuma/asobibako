@@ -429,8 +429,9 @@ function collar(fit: Fit, id: 'collar-red' | 'collar-blue') {
         const col = new Float32Array(pos.count * 3).fill(1);
         for (let i = 0; i < pos.count; i++) {
           const [x, y, z] = [pos.getX(i) / r, pos.getY(i) / r, pos.getZ(i) / r];
-          if (y < -0.25 && Math.abs(x) < 0.12 && z > 0) col.set([0.15, 0.1, 0.05], i * 3);
-          else if (y < -0.55 && z > -0.2 && Math.hypot(x, z) < 0.5) col.set([0.15, 0.1, 0.05], i * 3);
+          const slit = y < -0.25 && Math.abs(x) < 0.12 && z > 0;
+          const hole = y < -0.55 && z > -0.2 && Math.hypot(x, z) < 0.5;
+          if (slit || hole) col.set([0.15, 0.1, 0.05], i * 3);
         }
         bell.setAttribute('color', new THREE.BufferAttribute(col, 3));
         bell.translate(0, -w * 0.45 - R * 0.075 - r * 0.9, R * 0.02 + r * 0.25);

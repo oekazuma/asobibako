@@ -55,8 +55,7 @@ const CLEAR = 120;
 
 /** 祠と同じ作りで、ハッシュの種だけ別。街灯は夜の街の面にしか置かない */
 export function streetLightAt(g: Ground, cx: number, cy: number): StreetLight | null {
-  if (g !== 'city') return null;
-  if (hash(cx * 19 + 23, cy * 37 + 5) >= LIGHT_CHANCE) return null;
+  if (g !== 'city' || hash(cx * 19 + 23, cy * 37 + 5) >= LIGHT_CHANCE) return null;
   const x = cx * CELL + EDGE + hash(cx * 47 + 3, cy * 5 + 19) * (CELL - EDGE * 2);
   const y = cy * CELL + EDGE + hash(cx * 13 + 17, cy * 41 + 6) * (CELL - EDGE * 2);
   if (Math.hypot(x, y) < CLEAR || obstaclesNear(g, x, y, 12, []).length) return null;

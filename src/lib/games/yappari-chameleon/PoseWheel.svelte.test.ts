@@ -31,7 +31,7 @@ describe('PoseWheel', () => {
     const target = document.body.appendChild(document.createElement('div'));
     const app = mount(PoseWheel, { target, props: { play } });
     flushSync();
-    (target.querySelectorAll('.item')[0] as HTMLButtonElement).click();
+    (target.querySelector('.item') as HTMLButtonElement).click();
     expect(play.setPose).toHaveBeenCalledWith('curl');
     expect(play.closeWheel).toHaveBeenCalled();
     (target.querySelector('button.clear') as HTMLButtonElement).click();
@@ -63,7 +63,7 @@ describe('PoseWheel', () => {
     touch('pointermove', 590, 410);
     touch('pointermove', 590, 290);
     flushSync();
-    expect(target.querySelectorAll('.item')[0].classList.contains('lit')).toBe(true);
+    expect(target.querySelector('.item')!.classList.contains('lit')).toBe(true);
     touch('pointerup', 590, 290);
     expect(play.setPose).toHaveBeenCalledWith('curl');
     unmount(app);

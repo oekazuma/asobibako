@@ -157,8 +157,14 @@ function reveal(s: Quiz) {
 }
 
 export function guess(s: Quiz, by: Seat, text: string): Verdict | null {
-  if (s.mode !== 'egokoro' || s.phase !== 'draw') return null;
-  if (by === drawer(s) || !s.players.includes(by) || s.solved.includes(by)) return null;
+  if (
+    s.mode !== 'egokoro' ||
+    s.phase !== 'draw' ||
+    by === drawer(s) ||
+    !s.players.includes(by) ||
+    s.solved.includes(by)
+  )
+    return null;
   const verdict = judge(s.word, text);
   if (verdict !== 'right') return verdict;
   s.solved.push(by);
@@ -169,8 +175,15 @@ export function guess(s: Quiz, by: Seat, text: string): Verdict | null {
 }
 
 export function buzz(s: Quiz, by: Seat, rand = Math.random, words: readonly string[] = WORDS): boolean {
-  if (s.mode !== 'hayaoshi' || s.phase !== 'draw' || s.buzzer !== null) return false;
-  if (by === drawer(s) || !s.players.includes(by) || s.out.includes(by)) return false;
+  if (
+    s.mode !== 'hayaoshi' ||
+    s.phase !== 'draw' ||
+    s.buzzer !== null ||
+    by === drawer(s) ||
+    !s.players.includes(by) ||
+    s.out.includes(by)
+  )
+    return false;
   s.buzzer = by;
   s.answerLeft = ANSWER_S;
   s.buzzedAt = s.left;

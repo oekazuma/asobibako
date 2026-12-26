@@ -116,8 +116,7 @@ export function createState(level: Level): GameState {
 
 /** そこに線を引いてよいか。犬のすぐまわり・雲の中・地面の中はだめ */
 export function drawable(level: Level, x: number, y: number): boolean {
-  if (y > GROUND) return false;
-  if (level.pets.some((d) => Math.hypot(x - d.x, y - d.y) < KEEP_OUT)) return false;
+  if (y > GROUND || level.pets.some((d) => Math.hypot(x - d.x, y - d.y) < KEEP_OUT)) return false;
   return !level.noDraw.some((z) => x > z.x0 && x < z.x1 && y > z.y0 && y < z.y1);
 }
 
@@ -186,10 +185,15 @@ function advance(level: Level, last: Point, x: number, y: number): [number, numb
     const [nx, ny] = nudge(level, last.x + Math.cos(b) * step, last.y + Math.sin(b) * step);
     const moved = Math.hypot(nx - last.x, ny - last.y);
     // 寄せた先が元の場所に戻ったり、円の反対側へ飛んだり（線が犬の上を横切る）、指から遠ざかるならほかの向きを試す
-    if (moved < MIN_STEP / 4 || moved > step * 3 || Math.hypot(x - nx, y - ny) >= d) continue;
-    if (!drawable(level, nx, ny)) continue;
-    // 壁をまたぐ線は、落ちるときに壁と交わったまま抜けられずはじき飛ばされるので引かせない
-    if (level.walls.some((w) => crosses(w, [last.x, last.y, nx, ny]))) continue;
+    if (
+      moved < MIN_STEP / 4 ||
+      moved > step * 3 ||
+      Math.hypot(x - nx, y - ny) >= d ||
+      !drawable(level, nx, ny) ||
+      // 壁をまたぐ線は、落ちるときに壁と交わったまま抜けられずはじき飛ばされるので引かせない
+      level.walls.some((w) => crosses(w, [last.x, last.y, nx, ny]))
+    )
+      continue;
     return [nx, ny];
   }
   return null;
@@ -254,8 +258,13 @@ function collide(bee: Bee, segs: Seg[], r: number): boolean {
   const reach = r + LINE;
   for (const seg of segs) {
     // ハチの数と線分の数のかけ算で効くので、離れた線分は囲む四角だけで先に外す
-    if (bee.x + reach < Math.min(seg[0], seg[2]) || bee.x - reach > Math.max(seg[0], seg[2])) continue;
-    if (bee.y + reach < Math.min(seg[1], seg[3]) || bee.y - reach > Math.max(seg[1], seg[3])) continue;
+    if (
+      bee.x + reach < Math.min(seg[0], seg[2]) ||
+      bee.x - reach > Math.max(seg[0], seg[2]) ||
+      bee.y + reach < Math.min(seg[1], seg[3]) ||
+      bee.y - reach > Math.max(seg[1], seg[3])
+    )
+      continue;
     const out = pushOut(seg, LINE, bee.x, bee.y, r);
     if (!out) continue;
     const nx = out[0] - bee.x;

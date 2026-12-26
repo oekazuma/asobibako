@@ -79,8 +79,15 @@ function burst(w: World, ring: Ring): void {
   for (let i = 0; i < w.enemies.length; i++) {
     const e = w.enemies[i];
     const d = e.def;
-    if (!e.alive || d.prop || d.part || d.metal) continue;
-    if (Math.abs(e.x - ring.x) > w.view.w / 2 || Math.abs(e.y - ring.y) > w.view.h / 2) continue;
+    if (
+      !e.alive ||
+      d.prop ||
+      d.part ||
+      d.metal ||
+      Math.abs(e.x - ring.x) > w.view.w / 2 ||
+      Math.abs(e.y - ring.y) > w.view.h / 2
+    )
+      continue;
     // ヌシとボスは倒れうるので、倒した数はあとの生死で数える
     damageEnemy(w, i, d.boss || d.chief ? e.max * BOSS_CUT : e.hp, 0, 0);
     if (!e.alive) w.fairyKills += 1;
