@@ -7,7 +7,10 @@
 
   // version は「ビルド時刻(ms)-git の短いハッシュ」（vite.config.ts）
   const [stamp, hash = ''] = version.split('-');
-  const built = Number.isFinite(Number(stamp)) ? new Date(Number(stamp)).toLocaleString('ja-JP') : stamp;
+  // プリレンダーは CI の UTC で走るので、時間帯を決めないと開いた直後だけ 9 時間ずれて見える
+  const built = Number.isFinite(Number(stamp))
+    ? new Date(Number(stamp)).toLocaleString('ja-JP', { timeZone: 'Asia/Tokyo' })
+    : stamp;
 
   let checking = $state(false);
   let checked = $state(false);
