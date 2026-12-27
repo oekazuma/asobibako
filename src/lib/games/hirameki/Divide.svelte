@@ -4,8 +4,8 @@
 </script>
 
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import { capture } from '$lib/board-input';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import { capture } from '#asobibako/lib/board-input.ts';
   import { cellAt } from './cell';
   import { sounds } from './sounds';
   import type { DivideQ } from './types';

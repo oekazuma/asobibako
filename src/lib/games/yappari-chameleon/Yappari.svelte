@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import { animate } from '$lib/loop';
-  import type { Message } from '$lib/net/link';
-  import { MISMATCH, Party, type Seat } from '$lib/net/party.svelte';
+  import { animate } from '#asobibako/lib/loop.ts';
+  import type { Message } from '#asobibako/lib/net/link.ts';
+  import { MISMATCH, Party, type Seat } from '#asobibako/lib/net/party.svelte.ts';
   import Chameleon from './Chameleon.svelte';
   import { Crew } from './cpu/crew';
   import type { CpuChoice } from './cpu/levels';

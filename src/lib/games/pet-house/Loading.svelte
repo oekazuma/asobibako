@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
 
   let { title = 'よみこみちゅう…', note = 'いぬや ねこが じゅんびを しているよ' }: { title?: string; note?: string } =
     $props();

@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import type { Seat } from '$lib/net/party.svelte';
+  import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 
   export interface Bubble {
     id: number;

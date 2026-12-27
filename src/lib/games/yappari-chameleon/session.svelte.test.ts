@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { describe, expect, it, vi } from 'vitest';
-import type { Message } from '$lib/net/link';
-import type { Party, Seat } from '$lib/net/party.svelte';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
 import type { Host } from './host';
 import { SPAWNS } from './mansion/layout';
 import type { Level } from './move';
@@ -16,7 +16,7 @@ import { sounds } from './sounds';
 import type { World } from './world3d';
 
 vi.mock('./doll3d', () => ({ restHit: () => ({ p: [0, 1, 0], n: [0, 0, 1] }) }));
-vi.mock('$lib/audio.svelte', () => ({
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({
   tone: vi.fn(),
   sweep: vi.fn(),
   noise: vi.fn(),

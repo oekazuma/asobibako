@@ -7,7 +7,7 @@ import StageSelect from './StageSelect.svelte';
 import { emptyRecords } from './records';
 import { createWorld, summary } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {} }));
 
 describe('釜の画面', () => {
   afterEach(() => (document.body.innerHTML = ''));

@@ -1,4 +1,4 @@
-import type { Party, Seat } from '$lib/net/party.svelte';
+import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
 import type { Host } from '../host';
 import type { Settings } from '../referee';
 import { Bot } from './bot';

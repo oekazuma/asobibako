@@ -1,4 +1,4 @@
-import { shadow, sprite, stamp } from '$lib/fx';
+import { shadow, sprite, stamp } from '#asobibako/lib/fx.ts';
 import { WORLD_H, type GameState, type Walker } from './engine';
 
 type Face = 'calm' | 'happy' | 'scared';

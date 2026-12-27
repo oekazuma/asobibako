@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import { saveImage } from '$lib/share';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import { saveImage } from '#asobibako/lib/share.ts';
   import { MAX_PHOTOS, type Save } from './engine';
   import Stamps from './Stamps.svelte';
 

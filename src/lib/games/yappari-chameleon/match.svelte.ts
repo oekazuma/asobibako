@@ -1,4 +1,4 @@
-import type { Seat } from '$lib/net/party.svelte';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import { placeOf } from './mansion/layout';
 import { newMatch, PREVIEW, view, type GameMode, type Role, type View } from './referee';
 

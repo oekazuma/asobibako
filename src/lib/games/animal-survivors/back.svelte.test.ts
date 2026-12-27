@@ -10,7 +10,7 @@ import Shop from './Shop.svelte';
 import StageSelect from './StageSelect.svelte';
 import Trophies from './Trophies.svelte';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
 
 const r = emptyRecords();
 const SCREENS: [string, Component<never>, object][] = [

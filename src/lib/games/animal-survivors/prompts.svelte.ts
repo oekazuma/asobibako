@@ -10,7 +10,7 @@ import { firstTip, keepRelic, type TipId } from './records';
 import { WEAPONS } from './weapons';
 import { RELICS } from './relics';
 import { SHRINE_NAME } from './shrines';
-import type { Message } from '$lib/net/link';
+import type { Message } from '#asobibako/lib/net/link.ts';
 import { Lock } from './lock.svelte';
 import { sounds } from './sounds';
 import type { World } from './world';

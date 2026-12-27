@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import LineEditor from './LineEditor.svelte';
 import { SIZE } from './regions';
 
-vi.mock('$lib/audio.svelte', () => ({ wake: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ wake: () => {} }));
 
 function show() {
   const onedit = vi.fn();

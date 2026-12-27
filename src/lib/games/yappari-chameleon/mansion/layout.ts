@@ -1,5 +1,5 @@
-import type { Seat } from '$lib/net/party.svelte';
-import type { V3 } from '$lib/sculpt';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { Box, Level, Ramp } from '../move';
 import { LOBBY, LOBBY_SPAWNS, lobbyLights, lobbyPieces, lobbySlabs, podiumBoxes } from './lobby';
 import { artOf, propPieces } from './props';

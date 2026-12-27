@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { TRICKS } from './engine';
-import { SongClock } from '$lib/music/clock';
+import { SongClock } from '#asobibako/lib/music/clock.ts';
 import { chart, lessons, MOTION, Play, rankOf, type Note, type RhythmEvent } from './rhythm';
 import type { TrickId } from './types';
 

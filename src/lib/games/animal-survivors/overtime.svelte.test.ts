@@ -9,7 +9,7 @@ import Result from './Result.svelte';
 import StageSelect from './StageSelect.svelte';
 import { createWorld, type RunSummary } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {} }));
 
 const run: RunSummary = {
   animal: 'dog',

@@ -1,10 +1,10 @@
 <script lang="ts">
   import { onMount, untrack } from 'svelte';
   import { browser } from '$app/environment';
-  import { sfx } from '$lib/audio.svelte';
-  import { BoardInput } from '$lib/board-input';
-  import type { SoloProps } from '$lib/games';
-  import { animate } from '$lib/loop';
+  import { sfx } from '#asobibako/lib/audio.svelte.ts';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import { advice, ORDER_TEXT, spent, wrongText, type Advice } from './advice';
   import {
     createState,

@@ -1,11 +1,13 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { Link } from '$lib/net/link';
-import { PROTOCOL } from '$lib/net/party.svelte';
+import type { Link } from '#asobibako/lib/net/link.ts';
+import { PROTOCOL } from '#asobibako/lib/net/party.svelte.ts';
 import Lobby from './Lobby.svelte';
 import { handshake } from './test/handshake-hold';
 
-vi.mock('$lib/net/Handshake.svelte', async () => ({ default: (await import('./test/HandshakeStub.svelte')).default }));
+vi.mock('#asobibako/lib/net/Handshake.svelte', async () => ({
+  default: (await import('./test/HandshakeStub.svelte')).default
+}));
 
 const settle = () => new Promise((r) => setTimeout(r));
 

@@ -1,11 +1,11 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { asset, resolve } from '$app/paths';
-  import AppUpdate from '$lib/components/AppUpdate.svelte';
-  import Backup from '$lib/components/Backup.svelte';
-  import Icon from '$lib/components/Icon.svelte';
-  import MirrorRestore from '$lib/components/MirrorRestore.svelte';
-  import { pwaStatus, type PwaStatus } from '$lib/pwa';
+  import AppUpdate from '#asobibako/lib/components/AppUpdate.svelte';
+  import Backup from '#asobibako/lib/components/Backup.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import MirrorRestore from '#asobibako/lib/components/MirrorRestore.svelte';
+  import { pwaStatus, type PwaStatus } from '#asobibako/lib/pwa.ts';
 
   let status = $state<PwaStatus>({ standalone: false, swActive: false, cached: false });
 

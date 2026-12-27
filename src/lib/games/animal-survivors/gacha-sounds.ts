@@ -1,4 +1,4 @@
-import { noise, sweep, tone } from '$lib/audio.svelte';
+import { noise, sweep, tone } from '#asobibako/lib/audio.svelte.ts';
 import type { GachaEvent } from './gacha-show';
 
 const SOUNDS: Record<GachaEvent, () => void> = {

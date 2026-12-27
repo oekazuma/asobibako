@@ -1,4 +1,4 @@
-import type { Message } from '$lib/net/link';
+import type { Message } from '#asobibako/lib/net/link.ts';
 import type { Drawing, Miss } from './Result.svelte';
 import type { Stroke } from './strokes';
 

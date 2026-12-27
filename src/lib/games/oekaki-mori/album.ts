@@ -1,5 +1,5 @@
-import { icon } from '$lib/fx';
-import type { Seat } from '$lib/net/party.svelte';
+import { icon } from '#asobibako/lib/fx.ts';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import { lookOf, who } from './looks';
 import type { Drawing } from './Result.svelte';
 import { render } from './strokes';

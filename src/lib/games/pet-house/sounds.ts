@@ -1,5 +1,5 @@
-import { bus, sink } from '$lib/audio.svelte';
-import { note, type Instrument } from '$lib/music/instruments';
+import { bus, sink } from '#asobibako/lib/audio.svelte.ts';
+import { note, type Instrument } from '#asobibako/lib/music/instruments.ts';
 import {
   biquad,
   bubble,
@@ -14,7 +14,7 @@ import {
   shot,
   thump,
   white
-} from '$lib/music/synth';
+} from '#asobibako/lib/music/synth.ts';
 
 /**
  * 効果音。水は小さな泡の共鳴（高さが上がりながら消える短いサイン波）をたくさん重ね、

@@ -1,6 +1,6 @@
-import { inflate } from '$lib/inflate';
-import { remember } from '$lib/last-error';
-import type { Player } from '$lib/player';
+import { inflate } from '#asobibako/lib/inflate.ts';
+import { remember } from '#asobibako/lib/last-error.ts';
+import type { Player } from '#asobibako/lib/player.ts';
 
 /**
  * 2 台の端末を WebRTC の DataChannel で直接つなぐ。サーバーを置けないので、接続情報（SDP）は QR で 1 往復だけ見せ合う。

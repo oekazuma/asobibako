@@ -1,5 +1,5 @@
-import { icon, shadow, sprite, stamp } from '$lib/fx';
-import type { Seg } from '$lib/segments';
+import { icon, shadow, sprite, stamp } from '#asobibako/lib/fx.ts';
+import type { Seg } from '#asobibako/lib/segments.ts';
 import { BEE_LOOK, BEE_R, DOG_R, LINE, type GameState, type Pet, type Zone } from './engine';
 
 const bee = (frame: 0 | 1, fast: boolean) =>

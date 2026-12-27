@@ -1,4 +1,4 @@
-import { sprite } from '$lib/fx';
+import { sprite } from '#asobibako/lib/fx.ts';
 
 /** 走る人。frame 0 と 1 で足を入れ替える。色は群れごと */
 export function runner(color: string, deep: string, frame: 0 | 1) {

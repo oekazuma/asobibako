@@ -1,7 +1,7 @@
 import { flushSync, mount, tick, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { Work } from '$lib/coloring/book';
-import { SIZE } from '$lib/coloring/regions';
+import type { Work } from '#asobibako/lib/coloring/book.ts';
+import { SIZE } from '#asobibako/lib/coloring/regions.ts';
 import Nurie from './Nurie.svelte';
 
 const book = vi.hoisted(() => ({
@@ -10,13 +10,13 @@ const book = vi.hoisted(() => ({
   removeWork: vi.fn(async () => {})
 }));
 
-vi.mock('$lib/coloring/book', async (original) => ({
-  ...(await original<typeof import('$lib/coloring/book')>()),
+vi.mock('#asobibako/lib/coloring/book.ts', async (original) => ({
+  ...(await original<typeof import('#asobibako/lib/coloring/book.ts')>()),
   listWorks: async () => book.works,
   saveWork: book.saveWork,
   removeWork: book.removeWork
 }));
-vi.mock('$lib/coloring/art', () => ({
+vi.mock('#asobibako/lib/coloring/art.ts', () => ({
   templateArt: (template: unknown) => ({
     kind: 'template',
     template,
@@ -26,9 +26,11 @@ vi.mock('$lib/coloring/art', () => ({
   photoArt: (mask: Uint8Array) => ({ kind: 'photo', mask }),
   snapshot: () => 'data:image/jpeg;base64,'
 }));
-vi.mock('$lib/coloring/Canvas.svelte', async () => ({ default: (await import('./test/CanvasStub.svelte')).default }));
-vi.mock('$lib/coloring/sounds', () => ({ sounds: { fill: () => {}, undo: () => {}, done: () => {} } }));
-vi.mock('$lib/share', () => ({ saveImage: () => {} }));
+vi.mock('#asobibako/lib/coloring/Canvas.svelte', async () => ({
+  default: (await import('./test/CanvasStub.svelte')).default
+}));
+vi.mock('#asobibako/lib/coloring/sounds.ts', () => ({ sounds: { fill: () => {}, undo: () => {}, done: () => {} } }));
+vi.mock('#asobibako/lib/share.ts', () => ({ saveImage: () => {} }));
 
 const settle = async () => {
   for (let i = 0; i < 5; i++) await tick();
@@ -108,7 +110,9 @@ describe('Nurie', () => {
 
   // テンプレートのパスを直しても、保存した作品の場所の番号がずれないよう、作品に保存した線画で場所を分ける
   it('テンプレートの作品は、保存した線画で場所を分ける', async () => {
-    const { pack } = await vi.importActual<typeof import('$lib/coloring/book')>('$lib/coloring/book');
+    const { pack } = await vi.importActual<typeof import('#asobibako/lib/coloring/book.ts')>(
+      '#asobibako/lib/coloring/book.ts'
+    );
     const mask = new Uint8Array(SIZE * SIZE);
     for (let y = 0; y < SIZE; y++) mask[y * SIZE + SIZE / 2] = 1;
     book.works = [{ id: 'w', template: 'apple', lines: pack(mask), colors: {}, history: [], thumb: '', updated: 1 }];

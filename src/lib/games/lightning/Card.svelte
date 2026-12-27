@@ -1,7 +1,7 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import type { IconName } from '$lib/icons';
-  import type { Player } from '$lib/player';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { IconName } from '#asobibako/lib/icons.ts';
+  import type { Player } from '#asobibako/lib/player.ts';
   import type { Command, GameState } from './engine';
 
   let { player, game }: { player: Player; game: GameState } = $props();

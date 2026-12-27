@@ -1,6 +1,6 @@
-import { MAX_STEPS } from '$lib/coloring/paint';
-import type { Message } from '$lib/net/link';
-import type { Seat } from '$lib/net/party.svelte';
+import { MAX_STEPS } from '#asobibako/lib/coloring/paint.ts';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 
 /** 1 回の塗り。戻すときに、いまの色がこの塗りのままかを after で確かめる */
 export interface Dab {

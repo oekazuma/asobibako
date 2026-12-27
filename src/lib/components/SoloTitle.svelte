@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount, type Component } from 'svelte';
   import { asset } from '$app/paths';
-  import type { SoloMeta } from '$lib/games';
+  import type { SoloMeta } from '#asobibako/lib/games.ts';
 
   /** best はたどり着いたいちばん先のレベル（1..levels + 1）。◀ ▶ か一覧でそこまでの面を選び直せる */
   let {

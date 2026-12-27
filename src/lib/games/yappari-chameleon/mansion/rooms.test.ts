@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { idle, newBody, step, type Body, type Box, type Level } from '../move';
 import { levelOf, mansion, placeOf, SIZES, SPAWNS, type Piece } from './layout';
 import { LOBBY } from './lobby';

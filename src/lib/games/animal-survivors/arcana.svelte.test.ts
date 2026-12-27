@@ -11,8 +11,8 @@ import Survivors from './Survivors.svelte';
 import Trophy from './Trophy.svelte';
 import { createWorld, summary } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
-vi.mock('$lib/music/loop', () => ({
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
+vi.mock('#asobibako/lib/music/loop.ts', () => ({
   Loop: class {
     play() {}
     tick() {}

@@ -3,7 +3,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import CoopOverlay from './CoopOverlay.svelte';
 import { createWorld, summary } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
 
 describe('ふたりで遊ぶ画面', () => {
   afterEach(() => (document.body.innerHTML = ''));

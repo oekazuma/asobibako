@@ -1,5 +1,5 @@
-import type { Message } from '$lib/net/link';
-import type { Seat } from '$lib/net/party.svelte';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import type { Bubble } from './Bubbles.svelte';
 import type { View } from './engine';
 import type { Drawing, Miss } from './Result.svelte';

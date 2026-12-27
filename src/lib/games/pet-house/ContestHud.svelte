@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { COURSE, GATE_NAME, OBEDIENCE_ROUNDS, RANK_COLOR, RANKS } from './contest';
   import type { ContestPlay } from './contest-play.svelte';
   import ContestIntro from './ContestIntro.svelte';

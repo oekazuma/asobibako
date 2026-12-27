@@ -1,4 +1,4 @@
-import { sprite, stamp, type Particles } from '$lib/fx';
+import { sprite, stamp, type Particles } from '#asobibako/lib/fx.ts';
 import { radius, type Bug, type BugKind } from './engine';
 
 /**

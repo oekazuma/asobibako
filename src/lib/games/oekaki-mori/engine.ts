@@ -1,4 +1,4 @@
-import type { Seat } from '$lib/net/party.svelte';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import { judge, type Verdict } from './kana';
 import { WORDS } from './words';
 

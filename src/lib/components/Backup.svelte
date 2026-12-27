@@ -3,7 +3,15 @@
   import { version } from '$app/environment';
   import Icon from './Icon.svelte';
   import BackupConfirm from './BackupConfirm.svelte';
-  import { backedUpAt, backupFile, backupName, markBackedUp, MAX_BYTES, parseBackup, type Backup } from '$lib/backup';
+  import {
+    backedUpAt,
+    backupFile,
+    backupName,
+    markBackedUp,
+    MAX_BYTES,
+    parseBackup,
+    type Backup
+  } from '#asobibako/lib/backup.ts';
 
   let pending = $state<Backup | null>(null);
   let error = $state('');

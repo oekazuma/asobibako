@@ -1,4 +1,4 @@
-import type { Song } from '$lib/music/tune';
+import type { Song } from '#asobibako/lib/music/tune.ts';
 import type { Track } from './bgm';
 
 /** 本家の曲は使わず、雰囲気だけを寄せて作る。効果音が聞こえるよう gain は小さめ */

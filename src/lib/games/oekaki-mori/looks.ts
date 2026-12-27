@@ -1,5 +1,5 @@
-import type { IconName } from '$lib/icons';
-import type { Seat } from '$lib/net/party.svelte';
+import type { IconName } from '#asobibako/lib/icons.ts';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 
 /** 端末ごとに選ぶ動物。字を打たずに選べるので、小さい子もすぐ自分が分かる */
 export const LOOKS = [

@@ -1,5 +1,5 @@
-import { icon } from '$lib/fx';
-import type { IconName } from '$lib/icons';
+import { icon } from '#asobibako/lib/fx.ts';
+import type { IconName } from '#asobibako/lib/icons.ts';
 import type { Chart, Motion, Play } from './rhythm';
 
 /**

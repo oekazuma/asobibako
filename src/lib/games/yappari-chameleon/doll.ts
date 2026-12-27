@@ -1,4 +1,4 @@
-import { bounds, field, mesh, type Shape, type Surface, type V3 } from '$lib/sculpt';
+import { bounds, field, mesh, type Shape, type Surface, type V3 } from '#asobibako/lib/sculpt.ts';
 
 /**
  * 本家の白い人形。頭は小さな球で顔は描かず、首はほぼ無く頭が肩にめり込む。胴と手足は太く、手足は先のすぼまった

@@ -1,11 +1,11 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { hooks } from '$lib/test/hooks';
-import StubGame from '$lib/test/StubGame.svelte';
-import StubHowto from '$lib/test/StubHowto.svelte';
+import { hooks } from '#asobibako/lib/test/hooks.ts';
+import StubGame from '#asobibako/lib/test/StubGame.svelte';
+import StubHowto from '#asobibako/lib/test/StubHowto.svelte';
 import SoloShell from './SoloShell.svelte';
 
-vi.mock('$lib/audio.svelte', () => ({
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({
   audio: { muted: false },
   sfx: { start: () => {}, finish: () => {} },
   toggleMute: () => {},

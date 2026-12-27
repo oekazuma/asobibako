@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { ICONS, type IconName } from '$lib/icons';
+  import { ICONS, type IconName } from '#asobibako/lib/icons.ts';
 
   /** rotate は時計回りの角度（矢印の向きを変えるのに使う） */
   let { name, size = '1em', rotate = 0 }: { name: IconName; size?: string; rotate?: number } = $props();

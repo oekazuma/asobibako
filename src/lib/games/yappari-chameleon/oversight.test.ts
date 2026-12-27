@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { Level } from './move';
 import { bodyPoints, forward, inView, rate, REACH, sight, still, type Viewer } from './oversight';
 

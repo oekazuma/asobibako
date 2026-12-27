@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { Message } from '$lib/net/link';
-  import type { Seat } from '$lib/net/party.svelte';
+  import type { Message } from '#asobibako/lib/net/link.ts';
+  import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
   import Buzzer from './Buzzer.svelte';
   import Board from './Board.svelte';
   import Bubbles, { type Bubble } from './Bubbles.svelte';

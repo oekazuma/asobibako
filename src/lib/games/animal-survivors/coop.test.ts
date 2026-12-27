@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
-import type { Message } from '$lib/net/link';
-import { Party, type Pipe } from '$lib/net/party.svelte';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import { Party, type Pipe } from '#asobibako/lib/net/party.svelte.ts';
 import { CoopGuest, CoopHost } from './coop';
 import { heroRun } from './coop-run';
 import { UPGRADES } from './upgrades';

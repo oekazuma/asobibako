@@ -1,13 +1,13 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { onMount } from 'svelte';
-  import { sfx } from '$lib/audio.svelte';
-  import { BoardInput } from '$lib/board-input';
-  import Pips from '$lib/components/Pips.svelte';
-  import type { GameProps } from '$lib/games';
-  import { Gestures } from '$lib/gestures';
-  import { animate } from '$lib/loop';
-  import { sideOf } from '$lib/player';
+  import { sfx } from '#asobibako/lib/audio.svelte.ts';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import Pips from '#asobibako/lib/components/Pips.svelte';
+  import type { GameProps } from '#asobibako/lib/games.ts';
+  import { Gestures } from '#asobibako/lib/gestures.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
+  import { sideOf } from '#asobibako/lib/player.ts';
   import Card from './Card.svelte';
   import { answer, createState, GOAL, step, touch, type LightningEvent } from './engine';
   import { sounds } from './sounds';

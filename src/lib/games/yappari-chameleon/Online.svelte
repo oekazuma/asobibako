@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { bus } from '$lib/audio.svelte';
-  import { Loop } from '$lib/music/loop';
-  import type { Party } from '$lib/net/party.svelte';
+  import { bus } from '#asobibako/lib/audio.svelte.ts';
+  import { Loop } from '#asobibako/lib/music/loop.ts';
+  import type { Party } from '#asobibako/lib/net/party.svelte.ts';
   import { pick } from './bgm';
   import type { Crew } from './cpu/crew';
   import { Senses3d } from './cpu/senses3d';

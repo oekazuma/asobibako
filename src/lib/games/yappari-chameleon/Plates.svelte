@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import type { Seat } from '$lib/net/party.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
   import { nameOf } from './match.svelte';
   import type { Plate } from './session.svelte';
 

@@ -1,11 +1,11 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { sfx, wake } from '$lib/audio.svelte';
-  import { capture } from '$lib/board-input';
-  import { animate } from '$lib/loop';
-  import type { GameProps } from '$lib/games';
-  import type { Message } from '$lib/net/link';
-  import type { Player } from '$lib/player';
+  import { sfx, wake } from '#asobibako/lib/audio.svelte.ts';
+  import { capture } from '#asobibako/lib/board-input.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
+  import type { GameProps } from '#asobibako/lib/games.ts';
+  import type { Message } from '#asobibako/lib/net/link.ts';
+  import type { Player } from '#asobibako/lib/player.ts';
   import Orbs from './Orbs.svelte';
   import Pops, { type Pop } from './Pops.svelte';
   import RushCall from './RushCall.svelte';

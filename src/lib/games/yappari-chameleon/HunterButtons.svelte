@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { COOLDOWN } from './referee';
   import './round-button.css';
   import type { Session } from './session.svelte';

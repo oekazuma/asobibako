@@ -4,9 +4,9 @@
   import { beforeNavigate } from '$app/navigation';
   import { updated } from '$app/state';
   import '../app.css';
-  import { keepScreenAwake } from '$lib/wake-lock.svelte';
-  import { watch } from '$lib/last-error';
-  import { snapshot, watch as mirror } from '$lib/mirror';
+  import { keepScreenAwake } from '#asobibako/lib/wake-lock.svelte.ts';
+  import { watch } from '#asobibako/lib/last-error.ts';
+  import { snapshot, watch as mirror } from '#asobibako/lib/mirror.ts';
 
   let { children } = $props();
 

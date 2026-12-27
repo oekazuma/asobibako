@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { midi, score, Tune } from '$lib/music/tune';
+import { midi, score, Tune } from '#asobibako/lib/music/tune.ts';
 import { Bgm, loopSeconds } from './bgm';
 import { SONGS } from './songs';
 

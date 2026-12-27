@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { asset, resolve } from '$app/paths';
-  import type { GameMeta } from '$lib/games';
-  import { savedLevel } from '$lib/levels';
+  import type { GameMeta } from '#asobibako/lib/games.ts';
+  import { savedLevel } from '#asobibako/lib/levels.ts';
 
   let { game }: { game: GameMeta } = $props();
 

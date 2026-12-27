@@ -1,11 +1,11 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { Party } from '$lib/net/party.svelte';
+import type { Party } from '#asobibako/lib/net/party.svelte.ts';
 import Menu from './Menu.svelte';
 
 const nav = vi.hoisted(() => ({ goto: vi.fn() }));
 vi.mock('$app/navigation', () => nav);
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {} }));
 
 function show(host: boolean) {
   const party = { host, members: [1, 2], close: vi.fn() } as unknown as Party;

@@ -5,7 +5,7 @@ import { LINK_FUSE, LINK_SHOW } from './link';
 import { Prompts } from './prompts.svelte';
 import { addHero, createWorld } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
 
 describe('いっしょに！のボタン', () => {
   afterEach(() => (document.body.innerHTML = ''));

@@ -1,5 +1,5 @@
-import type { Seg } from '$lib/segments';
-import { difficulty, lerp, Rng } from '$lib/levels';
+import type { Seg } from '#asobibako/lib/segments.ts';
+import { difficulty, lerp, Rng } from '#asobibako/lib/levels.ts';
 import meta from './meta';
 import { GROUND, type Level, type Pet, type Point, type Zone } from './engine';
 

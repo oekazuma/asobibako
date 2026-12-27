@@ -1,7 +1,7 @@
 <script lang="ts">
   import Back from './Back.svelte';
-  import { audio, toggleMute } from '$lib/audio.svelte';
-  import Icon from '$lib/components/Icon.svelte';
+  import { audio, toggleMute } from '#asobibako/lib/audio.svelte.ts';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { FOREST_ART } from './art/forest';
   import { GRAVE_ART } from './art/graveyard';
   import { SNOW_ART } from './art/snow';

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { BoardInput } from '$lib/board-input';
-  import { animate } from '$lib/loop';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import { render, renderTail, snap, type Ink, type Stroke } from './strokes';
 
   let {

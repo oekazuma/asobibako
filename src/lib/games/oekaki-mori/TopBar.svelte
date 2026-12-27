@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Seat } from '$lib/net/party.svelte';
+  import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
   import type { View } from './engine';
   import Face from './Face.svelte';
   import { who } from './looks';

@@ -1,9 +1,9 @@
 import { flushSync, mount, tick, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { SIZE } from '$lib/coloring/regions';
-import { encodeLines } from '$lib/coloring/wire';
-import type { Message } from '$lib/net/link';
-import type { Party, Seat } from '$lib/net/party.svelte';
+import { SIZE } from '#asobibako/lib/coloring/regions.ts';
+import { encodeLines } from '#asobibako/lib/coloring/wire.ts';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
 import Together from './Together.svelte';
 
 const book = vi.hoisted(() => ({ saveWork: vi.fn(async () => {}) }));
@@ -13,11 +13,11 @@ const sent: Message[] = [];
 /** 宛先つきの知らせ */
 const sentTo: [unknown, Message][] = [];
 
-vi.mock('$lib/coloring/book', async (original) => ({
-  ...(await original<typeof import('$lib/coloring/book')>()),
+vi.mock('#asobibako/lib/coloring/book.ts', async (original) => ({
+  ...(await original<typeof import('#asobibako/lib/coloring/book.ts')>()),
   saveWork: book.saveWork
 }));
-vi.mock('$lib/coloring/art', () => ({
+vi.mock('#asobibako/lib/coloring/art.ts', () => ({
   templateArt: (template: unknown) => ({
     kind: 'template',
     template,
@@ -27,9 +27,11 @@ vi.mock('$lib/coloring/art', () => ({
   photoArt: (mask: Uint8Array) => ({ kind: 'photo', mask }),
   snapshot: () => 'data:image/jpeg;base64,'
 }));
-vi.mock('$lib/coloring/Canvas.svelte', async () => ({ default: (await import('./test/SheetStub.svelte')).default }));
-vi.mock('$lib/coloring/sounds', () => ({ sounds: sound }));
-vi.mock('$lib/share', () => ({ saveImage: () => {} }));
+vi.mock('#asobibako/lib/coloring/Canvas.svelte', async () => ({
+  default: (await import('./test/SheetStub.svelte')).default
+}));
+vi.mock('#asobibako/lib/coloring/sounds.ts', () => ({ sounds: sound }));
+vi.mock('#asobibako/lib/share.ts', () => ({ saveImage: () => {} }));
 
 /** 親 1 台だけの Party。知らせも操作も手元で回す */
 function soloHost(): Party {

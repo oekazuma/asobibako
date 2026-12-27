@@ -1,7 +1,7 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import StubGame from '$lib/test/StubGame.svelte';
-import StubHowto from '$lib/test/StubHowto.svelte';
+import StubGame from '#asobibako/lib/test/StubGame.svelte';
+import StubHowto from '#asobibako/lib/test/StubHowto.svelte';
 import SoloTitle from './SoloTitle.svelte';
 
 const meta = {

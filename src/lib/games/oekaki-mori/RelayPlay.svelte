@@ -7,7 +7,7 @@
 <script lang="ts">
   import Board from './Board.svelte';
   import KanaPad from './KanaPad.svelte';
-  import type { Seat } from '$lib/net/party.svelte';
+  import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
   import type { Task } from './relay';
   import { apply, ERASER, PENS, SIZES, type Ink, type Stroke } from './strokes';
   import Tools from './Tools.svelte';

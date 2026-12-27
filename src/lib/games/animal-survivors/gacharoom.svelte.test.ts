@@ -4,7 +4,7 @@ import CharSelect from './CharSelect.svelte';
 import GachaRoom from './GachaRoom.svelte';
 import { emptyRecords, loadRecords, RECORDS_KEY } from './records';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {} }));
 
 const card = (way: string) => document.querySelector(`[data-way="${way}"]`) as HTMLButtonElement;
 const button = (text: string) =>

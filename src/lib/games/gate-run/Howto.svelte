@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
 </script>
 
 <span class="howto-rule">指で左右に動かそう。仲間はまっすぐ前へ撃ちつづけ、門の数字は撃つと 1 ずつふえる</span>

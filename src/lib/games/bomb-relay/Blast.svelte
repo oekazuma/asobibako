@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Player } from '$lib/player';
+  import type { Player } from '#asobibako/lib/player.ts';
 
   let { side, x, y }: { side: Player; x: number; y: number } = $props();
 </script>

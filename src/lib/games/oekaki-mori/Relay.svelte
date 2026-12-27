@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import type { Party, Seat } from '$lib/net/party.svelte';
-  import { saveImage } from '$lib/share';
+  import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
+  import { saveImage } from '#asobibako/lib/share.ts';
   import type { Entry, Task } from './relay';
   import { relayAlbum } from './relay-album';
   import RelayPlay from './RelayPlay.svelte';

@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { Effects } from './effects';
 import { addHero, createWorld } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({
   audio: { muted: false },
   toggleMute: () => {},
   bus: () => null,

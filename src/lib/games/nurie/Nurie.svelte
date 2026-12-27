@@ -1,19 +1,19 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte';
-  import type { SoloProps } from '$lib/games';
-  import { saveImage } from '$lib/share';
-  import { photoArt, snapshot, templateArt, type Art } from '$lib/coloring/art';
-  import { listWorks, newId, pack, removeWork, saveWork, unpack, type Work } from '$lib/coloring/book';
-  import Canvas from '$lib/coloring/Canvas.svelte';
-  import LineFix from '$lib/coloring/LineFix.svelte';
-  import { empty, fill, undo, type Coloring } from '$lib/coloring/paint';
-  import Palette, { COLORS } from '$lib/coloring/Palette.svelte';
-  import PhotoMaker from '$lib/coloring/PhotoMaker.svelte';
-  import Picker from '$lib/coloring/Picker.svelte';
-  import { hideCovered, label, type Regions } from '$lib/coloring/regions';
-  import { remap } from '$lib/coloring/remap';
-  import { sounds } from '$lib/coloring/sounds';
-  import { TEMPLATES, type Template } from '$lib/coloring/templates';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { saveImage } from '#asobibako/lib/share.ts';
+  import { photoArt, snapshot, templateArt, type Art } from '#asobibako/lib/coloring/art.ts';
+  import { listWorks, newId, pack, removeWork, saveWork, unpack, type Work } from '#asobibako/lib/coloring/book.ts';
+  import Canvas from '#asobibako/lib/coloring/Canvas.svelte';
+  import LineFix from '#asobibako/lib/coloring/LineFix.svelte';
+  import { empty, fill, undo, type Coloring } from '#asobibako/lib/coloring/paint.ts';
+  import Palette, { COLORS } from '#asobibako/lib/coloring/Palette.svelte';
+  import PhotoMaker from '#asobibako/lib/coloring/PhotoMaker.svelte';
+  import Picker from '#asobibako/lib/coloring/Picker.svelte';
+  import { hideCovered, label, type Regions } from '#asobibako/lib/coloring/regions.ts';
+  import { remap } from '#asobibako/lib/coloring/remap.ts';
+  import { sounds } from '#asobibako/lib/coloring/sounds.ts';
+  import { TEMPLATES, type Template } from '#asobibako/lib/coloring/templates.ts';
 
   // 自由あそびなので、シェルから受ける level と onfinish は使わない
   const _props: SoloProps = $props();

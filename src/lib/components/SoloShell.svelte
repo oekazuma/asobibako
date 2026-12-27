@@ -1,12 +1,12 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { onMount } from 'svelte';
   import { SvelteSet } from 'svelte/reactivity';
   import { resolve } from '$app/paths';
-  import { audio, sfx, toggleMute, wake } from '$lib/audio.svelte';
-  import type { SoloMeta, SoloModule } from '$lib/games';
-  import { nextOpen, saveLevel, savedLevel, saveSolved, savedSolved } from '$lib/levels';
-  import { Settle } from '$lib/settle.svelte';
+  import { audio, sfx, toggleMute, wake } from '#asobibako/lib/audio.svelte.ts';
+  import type { SoloMeta, SoloModule } from '#asobibako/lib/games.ts';
+  import { nextOpen, saveLevel, savedLevel, saveSolved, savedSolved } from '#asobibako/lib/levels.ts';
+  import { Settle } from '#asobibako/lib/settle.svelte.ts';
   import LevelSelect from './LevelSelect.svelte';
   import SoloResult from './SoloResult.svelte';
   import SoloTitle from './SoloTitle.svelte';

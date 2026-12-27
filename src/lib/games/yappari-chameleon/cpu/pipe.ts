@@ -1,5 +1,5 @@
-import type { Message } from '$lib/net/link';
-import type { Pipe } from '$lib/net/party.svelte';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Pipe } from '#asobibako/lib/net/party.svelte.ts';
 
 /**
  * 手元でつないだ 2 本の管。Link と同じく JSON で写して渡し（$state の配列を相手に持たせない）、最初の聞き手が付くまで

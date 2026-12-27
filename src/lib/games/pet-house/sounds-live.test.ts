@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const sinkMock = vi.fn();
 const busMock = vi.fn();
-vi.mock('$lib/audio.svelte', () => ({ sink: sinkMock, bus: busMock }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ sink: sinkMock, bus: busMock }));
 
 const { sounds } = await import('./sounds');
 

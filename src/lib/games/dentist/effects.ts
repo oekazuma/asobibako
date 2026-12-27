@@ -1,4 +1,4 @@
-import { CONFETTI, Floaters, Particles, Shake } from '$lib/fx';
+import { CONFETTI, Floaters, Particles, Shake } from '#asobibako/lib/fx.ts';
 import type { Tooth } from './animals';
 import { TRASH, type DentistEvent, type GameState } from './engine';
 import { drawToothBase } from './paint/teeth';

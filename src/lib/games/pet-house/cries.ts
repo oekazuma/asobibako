@@ -1,7 +1,7 @@
-import { bus } from '$lib/audio.svelte';
+import { bus } from '#asobibako/lib/audio.svelte.ts';
 import { BREEDS } from './breeds';
 import type { PetFx } from './effects';
-import { master } from '$lib/music/synth';
+import { master } from '#asobibako/lib/music/synth.ts';
 import type { BreedId } from './types';
 
 /**

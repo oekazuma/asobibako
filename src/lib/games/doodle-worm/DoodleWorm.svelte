@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { BoardInput } from '$lib/board-input';
-  import type { SoloProps } from '$lib/games';
-  import { animate } from '$lib/loop';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import Battle from './Battle.svelte';
   import {
     add,

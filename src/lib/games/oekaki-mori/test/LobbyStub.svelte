@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Party, Seat } from '$lib/net/party.svelte';
+  import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
   import { lobby } from './lobby-hold';
 
   // 本物のロビーは QR の手順が要るので、つなぐ口だけをテストへ渡す

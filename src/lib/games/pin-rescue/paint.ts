@@ -1,5 +1,5 @@
-import { sprite, stamp } from '$lib/fx';
-import type { Seg } from '$lib/segments';
+import { sprite, stamp } from '#asobibako/lib/fx.ts';
+import type { Seg } from '#asobibako/lib/segments.ts';
 import { drawActors } from './actors';
 import type { LiquidLayer } from './liquid';
 import { R, WALL, WORLD_H, type GameState } from './engine';

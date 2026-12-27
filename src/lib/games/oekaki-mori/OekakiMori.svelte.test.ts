@@ -1,13 +1,13 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { Message } from '$lib/net/link';
-import type { Party, Seat } from '$lib/net/party.svelte';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
 import OekakiMori from './OekakiMori.svelte';
 import { lobby } from './test/lobby-hold';
 
 const audio = vi.hoisted(() => ({ wake: vi.fn(), toggleMute: vi.fn() }));
 
-vi.mock('$lib/audio.svelte', () => ({
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({
   audio: { muted: false },
   wake: audio.wake,
   toggleMute: audio.toggleMute,

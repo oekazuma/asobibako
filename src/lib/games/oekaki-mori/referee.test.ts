@@ -1,10 +1,10 @@
 import { describe, expect, it, vi } from 'vitest';
-import type { Message } from '$lib/net/link';
-import type { Party, Seat } from '$lib/net/party.svelte';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
 import { Referee } from './referee';
 
 // 審判はフレームごとに時間を進めるが、このテストは操作への返事だけを見る
-vi.mock('$lib/loop', () => ({ animate: () => () => {} }));
+vi.mock('#asobibako/lib/loop.ts', () => ({ animate: () => () => {} }));
 
 function fakeParty(members: Seat[]) {
   const acts = new Set<(m: Message, from: Seat) => void>();

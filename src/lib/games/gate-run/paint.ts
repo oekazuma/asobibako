@@ -1,4 +1,4 @@
-import { icon, label, stamp } from '$lib/fx';
+import { icon, label, stamp } from '#asobibako/lib/fx.ts';
 import { BARREL_R, crowdCenter, enemyCount, MAX_DOTS, type GameState, type Item } from './engine';
 import { barrel, castle, foe, runner, tree } from './sprites';
 

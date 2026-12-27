@@ -1,4 +1,4 @@
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { RGB } from '../color';
 import { moodAt, relight, type Mood } from '../mansion/moods';
 import type { Me } from '../net';

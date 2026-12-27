@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { Atlas } from './atlas';
 import { BONES, JOINTS, PARENT, type Bone, type DollSurface } from './doll';
 import type { Hit } from './paint';

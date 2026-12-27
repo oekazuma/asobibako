@@ -15,17 +15,17 @@ Session とひろばは全員そろうまで覆いを外さない。
 アクセサリーは `accessories.ts` がペットごとに首や頭の形を測って合わせ、体と同じ骨で曲げる。
 ねこじゃらしのひもと羽根の揺れは `wand.ts` の質点ばね。
 BGM は `bgm.ts` の `Bgm`（曲は `songs.ts`）が場面ごとのループを毎フレームの `tick()` で先の拍まで予約し、共通の `src/lib/music/` の `tune.ts`（`playStep`）と `synth.ts`（出口の `bgmOut`）で鳴らし、鳴き声は `cries.ts` がフォルマントで種類ごとに合成する。
-どちらも `$lib/audio.svelte` の `bus()`（wake 前・ミュート中は無い）から出す。
+どちらも `#asobibako/lib/audio.svelte.ts` の `bus()`（wake 前・ミュート中は無い）から出す。
 ソファとベッドは `layout.ts` の `roomPerches()` が返す「乗る場所」で、ペットは高さ（`Actor.y`）を持って飛び乗る。
 なでた場所（頭・あご・おなか・しっぽなど）は `world3d.ts` の `pickPart` が骨を覆う丸で決め、場所ごとの好き嫌いと反応は `petting.ts` の表にある。
 しつけの「おしえる」はリズムあそび（`rhythm-play.svelte.ts`）で、曲に合わせて流れてくるノーツを芸ごとの指の動き（タップ・スワイプ・ぐるっと・長押し）で叩き、1 曲の成績で覚えた回数が進む。
-譜面・判定・成績は `rhythm.ts`、曲の時計は `$lib/music/clock.ts` の `SongClock`、レーンの絵は `rhythm-draw.ts` で、曲は `$lib/music/tune.ts` の `Tune` が同じ時計に合わせて鳴らす。
+譜面・判定・成績は `rhythm.ts`、曲の時計は `#asobibako/lib/music/clock.ts` の `SongClock`、レーンの絵は `rhythm-draw.ts` で、曲は `#asobibako/lib/music/tune.ts` の `Tune` が同じ時計に合わせて鳴らす。
 時計は音が鳴っていれば AudioContext の時刻から出力の遅れを引いたもの、ミュート中は performance の時刻で進め、切り替わっても飛ばない。
 このモードは `smooth` で描く回数を 60 に保つ。
 スタンプ帳の条件とごほうびは `stamps.ts`（数える値は Save の `counters`）。
 組み立てたペットの形は重いので、版ごとに IndexedDB（`asobibako-pet-house`）へ控える。
 タイトルのあいだに読むのは飼っている種類だけで、ほかの種類は、ひろばとおさんぽが `prepare()` で、いどうちゅうのあいだに読む（最長 1.5 秒）。
-ペットのモデル（`models.ts`）は種類ごとの寸法の表（`looks.ts`）と action ごとの目標のかっこう（`pose.ts`）から、なめらかな 1 枚の体（`$lib/sculpt.ts`。形の控えの版にも含める）を骨で曲げ、体の面に色と短い毛並みを描く（`fur.ts`）。
+ペットのモデル（`models.ts`）は種類ごとの寸法の表（`looks.ts`）と action ごとの目標のかっこう（`pose.ts`）から、なめらかな 1 枚の体（`#asobibako/lib/sculpt.ts`。形の控えの版にも含める）を骨で曲げ、体の面に色と短い毛並みを描く（`fur.ts`）。
 足の短い種類（コーギー・ダックス・マンチカン）は `looks.ts` の `lower()` が胴の下の足だけを縦に縮め、`models.ts` の `shorten()` がかっこうの腰の下げ方を浅くし、おすわりでは胸から上を起こして床に沈まないようにする。
 3D の画面の細かさと影の大きさは、遊ぶ端末（iPad Air）に合わせた値に `world3d.ts` が固定する。
 保存は `asobibako:pet-house`（写真は `asobibako:pet-house:photos`）で、読めない保存は新しく始める前に `asobibako:pet-house:broken` へ 1 つだけ写して（すでに写しがあれば残す。書き出しと控えにも入る）、閉じていたあいだの減りは開いたときと前面に戻ったときだけ `catchUp()` でまとめて入れ、下限より下げない。

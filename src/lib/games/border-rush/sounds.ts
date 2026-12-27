@@ -1,4 +1,4 @@
-import { tone } from '$lib/audio.svelte';
+import { tone } from '#asobibako/lib/audio.svelte.ts';
 
 export const sounds = {
   tap: () => tone(660, 90),

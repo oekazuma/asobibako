@@ -1,4 +1,4 @@
-import { noise, tone } from '$lib/audio.svelte';
+import { noise, tone } from '#asobibako/lib/audio.svelte.ts';
 
 export const sounds = {
   ink: () => tone(900 + Math.random() * 200, 20, 'sine', 0.02),

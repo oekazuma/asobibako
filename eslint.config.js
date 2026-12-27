@@ -132,6 +132,14 @@ export default ts.config(
               message:
                 'json() と text() は SvelteKit 3 で非推奨です。json() は Response.json()、text() は new Response() を使ってください。'
             }
+          ],
+          patterns: [
+            { group: ['$lib'], message: '$lib は SvelteKit 3 に無いので、src/ は #asobibako/ で参照してください。' },
+            {
+              // group は .gitignore の書き方で、先頭の # がコメントになるので regex で書く
+              regex: '^#asobibako/.*\\.js$',
+              message: '#asobibako/ は .ts で書いてください。'
+            }
           ]
         }
       ]

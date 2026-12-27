@@ -1,4 +1,4 @@
-import { inflate } from '$lib/inflate';
+import { inflate } from '#asobibako/lib/inflate.ts';
 import { pack, unpack } from './book';
 import { SIZE } from './regions';
 

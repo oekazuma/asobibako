@@ -1,4 +1,4 @@
-import { difficulty, lerp, Rng } from '$lib/levels';
+import { difficulty, lerp, Rng } from '#asobibako/lib/levels.ts';
 import meta from './meta';
 
 /**

@@ -1,9 +1,9 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { onMount } from 'svelte';
-  import { BoardInput } from '$lib/board-input';
-  import type { SoloProps } from '$lib/games';
-  import { animate } from '$lib/loop';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import { createState, pinAt, pull, step, WORLD_H } from './engine';
   import { PinFx } from './effects';
   import { LiquidLayer } from './liquid';

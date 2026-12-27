@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import type { IconName } from '$lib/icons';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { IconName } from '#asobibako/lib/icons.ts';
   import { CONTESTS, ENTRY_ENERGY, RANK_COLOR, RANKS, contestOf, entry, prize, topRank } from './contest';
   import { kindOf, type Pet, type Save } from './engine';
   import type { ContestId } from './types';

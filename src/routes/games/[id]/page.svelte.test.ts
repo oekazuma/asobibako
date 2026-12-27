@@ -1,6 +1,6 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, expect, it, vi } from 'vitest';
-import { games } from '$lib/games';
+import { games } from '#asobibako/lib/games.ts';
 import { load } from './+page';
 import Page from './+page.svelte';
 

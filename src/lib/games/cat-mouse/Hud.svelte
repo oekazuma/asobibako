@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import type { Player } from '$lib/player';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { Player } from '#asobibako/lib/player.ts';
   import { type Phase, ROUND_S } from './engine';
 
   let {

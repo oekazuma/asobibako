@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { capture, toBoardPoint, TURNED_QUERY } from '$lib/board-input';
+  import { capture, toBoardPoint, TURNED_QUERY } from '#asobibako/lib/board-input.ts';
 
   /** active のあいだだけ書ける。書いたものは閉じても残し、下の図の操作はさまたげない */
   let { active }: { active: boolean } = $props();

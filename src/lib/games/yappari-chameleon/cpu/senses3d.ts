@@ -1,6 +1,6 @@
 import * as THREE from 'three';
-import type { Seat } from '$lib/net/party.svelte';
-import type { V3 } from '$lib/sculpt';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { HEIGHT } from '../doll';
 import { bakePose, type DollRig } from '../doll3d';
 import type { Me } from '../net';

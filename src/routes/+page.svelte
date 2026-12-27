@@ -2,11 +2,11 @@
   import { onMount } from 'svelte';
   import { resolve } from '$app/paths';
   import { updated } from '$app/state';
-  import GameCard from '$lib/components/GameCard.svelte';
-  import Icon from '$lib/components/Icon.svelte';
-  import Logo from '$lib/components/Logo.svelte';
-  import { games, type GameMeta } from '$lib/games';
-  import { menuTab, recentGames, setMenuTab } from '$lib/recent';
+  import GameCard from '#asobibako/lib/components/GameCard.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import Logo from '#asobibako/lib/components/Logo.svelte';
+  import { games, type GameMeta } from '#asobibako/lib/games.ts';
+  import { menuTab, recentGames, setMenuTab } from '#asobibako/lib/recent.ts';
 
   const tabs = [
     { players: 1, label: 'ひとりで', title: 'ひとりで あそぶ', color: 'p1' },

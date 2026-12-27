@@ -1,13 +1,13 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { onMount } from 'svelte';
   import { resolve } from '$app/paths';
-  import { audio, sfx, toggleMute, wake } from '$lib/audio.svelte';
-  import { capture } from '$lib/board-input';
-  import type { DuelMeta, GameModule } from '$lib/games';
-  import type { Net } from '$lib/net/link';
-  import { Settle } from '$lib/settle.svelte';
-  import type { Player } from '$lib/player';
+  import { audio, sfx, toggleMute, wake } from '#asobibako/lib/audio.svelte.ts';
+  import { capture } from '#asobibako/lib/board-input.ts';
+  import type { DuelMeta, GameModule } from '#asobibako/lib/games.ts';
+  import type { Net } from '#asobibako/lib/net/link.ts';
+  import { Settle } from '#asobibako/lib/settle.svelte.ts';
+  import type { Player } from '#asobibako/lib/player.ts';
   import ResultScreen from './ResultScreen.svelte';
   import TitleScreen from './TitleScreen.svelte';
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { BoardInput } from '$lib/board-input';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
   import { panCrop, visible, type Crop } from './crop';
 
   let { bmp, crop = $bindable() }: { bmp: ImageBitmap; crop: Crop } = $props();

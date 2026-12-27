@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { BoardInput } from '$lib/board-input';
-  import { animate } from '$lib/loop';
-  import { Settle } from '$lib/settle.svelte';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
+  import { Settle } from '#asobibako/lib/settle.svelte.ts';
   import type { CoopGuest, CoopHost, Outcome, Pauser } from './coop';
   import CoopOverlay from './CoopOverlay.svelte';
   import { draw, fitCanvas, type ViewSize } from './draw';

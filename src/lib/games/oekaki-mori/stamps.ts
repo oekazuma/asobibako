@@ -1,4 +1,4 @@
-import type { IconName } from '$lib/icons';
+import type { IconName } from '#asobibako/lib/icons.ts';
 
 /** 当てる人が描く人へ送るスタンプ。字を打てない小さい子も参加できる */
 export const STAMPS = [

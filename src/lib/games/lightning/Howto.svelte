@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
 </script>
 
 <span class="howto-rule">真ん中の指示どおりに、相手より早く！</span>

@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { BREED_IDS, BREEDS } from './breeds';
 import { LOOKS } from './looks';
 import { FOAM_SPOTS, createPet } from './models';
-import { field } from '$lib/sculpt';
+import { field } from '#asobibako/lib/sculpt.ts';
 import type { AccessoryId, BreedId, PetAction } from './types';
 
 const ACTIONS: PetAction[] = [

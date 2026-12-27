@@ -1,4 +1,4 @@
-import { CONFETTI, Floaters, Particles, type Projector } from '$lib/fx';
+import { CONFETTI, Floaters, Particles, type Projector } from '#asobibako/lib/fx.ts';
 import { FIRE, MONEY, type CampEvent, type GameState } from './engine';
 
 const UPGRADE_TEXT = {

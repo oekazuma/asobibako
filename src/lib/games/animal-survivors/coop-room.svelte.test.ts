@@ -1,6 +1,6 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { Link } from '$lib/net/link';
+import type { Link } from '#asobibako/lib/net/link.ts';
 import CharSelect from './CharSelect.svelte';
 import CoopPick from './CoopPick.svelte';
 import CoopRoom from './CoopRoom.svelte';
@@ -9,8 +9,10 @@ import { emptyRecords } from './records';
 type Shake = { onlink: (link: Link) => Promise<void>; onfail: (text: string) => void };
 const shakes = vi.hoisted(() => [] as Shake[]);
 // QR とカメラの手順は描かず、渡された口だけを控える
-vi.mock('$lib/net/Handshake.svelte', () => ({ default: (_: unknown, props: Shake) => void shakes.push(props) }));
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
+vi.mock('#asobibako/lib/net/Handshake.svelte', () => ({
+  default: (_: unknown, props: Shake) => void shakes.push(props)
+}));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
 
 describe('ふたりで遊ぶ', () => {
   afterEach(() => (document.body.innerHTML = ''));

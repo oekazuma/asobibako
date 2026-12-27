@@ -1,11 +1,11 @@
 import { describe, expect, it, vi } from 'vitest';
-import type { Message } from '$lib/net/link';
-import type { Party, Seat } from '$lib/net/party.svelte';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
 import { GRACE_S } from './engine';
 import { RelayReferee } from './relay-referee';
 
 const frames = vi.hoisted(() => ({ list: [] as ((dt: number) => void)[] }));
-vi.mock('$lib/loop', () => ({
+vi.mock('#asobibako/lib/loop.ts', () => ({
   animate: (f: (dt: number) => void) => {
     frames.list.push(f);
     return () => {};

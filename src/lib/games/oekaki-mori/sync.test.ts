@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { Link, type Message } from '$lib/net/link';
+import { Link, type Message } from '#asobibako/lib/net/link.ts';
 import { catchUp } from './sync';
 import { PENS, SIZES, snap, type Stroke } from './strokes';
 

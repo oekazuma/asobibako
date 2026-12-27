@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { CONFETTI } from '$lib/fx';
+  import { CONFETTI } from '#asobibako/lib/fx.ts';
 
   /** 落ちる距離。半分の画面では枠の外へ出れば十分なので、使う側が指定する */
   let { count = 36, fall = '110cqh' }: { count?: number; fall?: string } = $props();

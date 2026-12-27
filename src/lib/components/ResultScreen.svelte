@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Confetti from '$lib/components/Confetti.svelte';
-  import type { Player } from '$lib/player';
+  import Confetti from '#asobibako/lib/components/Confetti.svelte';
+  import type { Player } from '#asobibako/lib/player.ts';
 
   let { winner, wins, onagain }: { winner: Player; wins: Record<Player, number>; onagain: () => void } = $props();
 </script>

@@ -2,8 +2,8 @@
   import ArcanaRow from './ArcanaRow.svelte';
   import GearRow from './GearRow.svelte';
   import { onDestroy } from 'svelte';
-  import { audio, toggleMute } from '$lib/audio.svelte';
-  import Icon from '$lib/components/Icon.svelte';
+  import { audio, toggleMute } from '#asobibako/lib/audio.svelte.ts';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { itemArt } from './art/evolved';
   import { ITEM_ART } from './art/items';
   import { clock } from './hud';

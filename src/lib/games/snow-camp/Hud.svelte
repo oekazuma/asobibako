@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
 
   let { level, wallet, goal }: { level: number; wallet: number; goal: number } = $props();
 </script>

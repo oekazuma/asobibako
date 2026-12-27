@@ -1,6 +1,6 @@
-import type { Message } from '$lib/net/link';
-import { Party, type Pipe, type Seat } from '$lib/net/party.svelte';
-import type { V3 } from '$lib/sculpt';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import { Party, type Pipe, type Seat } from '#asobibako/lib/net/party.svelte.ts';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { HEIGHT } from '../doll';
 import { levelOf, mansion, SPAWNS } from '../mansion/layout';
 import { Match } from '../match.svelte';

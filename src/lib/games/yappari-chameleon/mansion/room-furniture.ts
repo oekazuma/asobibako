@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { finish, type Finish } from '../textures';
 import { hunterSign } from '../textures-rooms';
 import type { Kind, Piece } from './layout';

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Message } from '$lib/net/link';
+import type { Message } from '#asobibako/lib/net/link.ts';
 import { pipes } from './pipe';
 
 describe('手元の管', () => {

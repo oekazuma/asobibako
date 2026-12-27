@@ -4,7 +4,7 @@ import Album from './Album.svelte';
 import { newSave, type Save } from './engine';
 
 const saveImage = vi.fn();
-vi.mock('$lib/share', () => ({ saveImage: (...args: unknown[]) => saveImage(...args) }));
+vi.mock('#asobibako/lib/share.ts', () => ({ saveImage: (...args: unknown[]) => saveImage(...args) }));
 
 describe('アルバム', () => {
   let target: HTMLElement;

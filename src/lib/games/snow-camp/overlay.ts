@@ -1,4 +1,4 @@
-import { label } from '$lib/fx';
+import { label } from '#asobibako/lib/fx.ts';
 import { FIRE, MONEY, TABLE, type GameState, type PadId } from './engine';
 
 const PAD_NAME: Record<PadId, string> = { bag: 'もてる数', power: 'つよさ', fire: 'やく早さ', home: 'いえ' };

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Sheet from '$lib/components/Sheet.svelte';
+  import Sheet from '#asobibako/lib/components/Sheet.svelte';
   import type { Stroke } from './engine';
   import { LOOKS, type Look } from './looks';
   import { portrait } from './paint';

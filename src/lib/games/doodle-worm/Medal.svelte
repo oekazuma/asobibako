@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import type { Doodle } from './stock';
 
   let { doodle }: { doodle: Doodle } = $props();

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Confetti from '$lib/components/Confetti.svelte';
-  import Icon from '$lib/components/Icon.svelte';
+  import Confetti from '#asobibako/lib/components/Confetti.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   let {
     cleared,
     complete,

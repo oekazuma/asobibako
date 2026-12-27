@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import type { IconName } from '$lib/icons';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { IconName } from '#asobibako/lib/icons.ts';
   import { PHASE_NAME, WEATHER_NAME, type Phase, type Weather } from './daytime';
 
   let { sky }: { sky: { phase: Phase; weather: Weather } } = $props();

@@ -1,4 +1,4 @@
-import type { GameMeta } from '$lib/games';
+import type { GameMeta } from '#asobibako/lib/games.ts';
 
 export default {
   id: 'dentist',

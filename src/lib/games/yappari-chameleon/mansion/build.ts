@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { checker, coffer, damask, finish, marble, wainscot, woodPanel, wornChecker, type Finish } from '../textures';
 import type { Level } from '../move';
 import {

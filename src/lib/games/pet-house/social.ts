@@ -1,7 +1,7 @@
 import type { Actor } from './behavior';
 import type { Spot } from './layout';
 import { LOOKS } from './looks';
-import { closest, crosses, type Seg } from '$lib/segments';
+import { closest, crosses, type Seg } from '#asobibako/lib/segments.ts';
 import type { BreedId } from './types';
 
 /**

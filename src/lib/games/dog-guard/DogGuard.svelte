@@ -1,12 +1,12 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { sfx } from '$lib/audio.svelte';
-  import { BoardInput } from '$lib/board-input';
-  import type { SoloProps } from '$lib/games';
-  import { animate } from '$lib/loop';
+  import { sfx } from '#asobibako/lib/audio.svelte.ts';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import { addPoint, createState, finishStroke, LINE, step, WORLD_H } from './engine';
   import { levelFor } from './levels';
-  import { CONFETTI, Particles, Shake } from '$lib/fx';
+  import { CONFETTI, Particles, Shake } from '#asobibako/lib/fx.ts';
   import Hud from './Hud.svelte';
   import { backdrop, paint } from './paint';
   import { sounds } from './sounds';

@@ -1,6 +1,6 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { describe, expect, it } from 'vitest';
-import type { Seat } from '$lib/net/party.svelte';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import Hud from './Hud.svelte';
 import { Match } from './match.svelte';
 import { DEFAULTS, newMatch, view, type View } from './referee';

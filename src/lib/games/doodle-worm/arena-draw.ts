@@ -1,4 +1,4 @@
-import { Floaters, icon, Particles, Shake } from '$lib/fx';
+import { Floaters, icon, Particles, Shake } from '#asobibako/lib/fx.ts';
 import { ACT, CHARGE, WINDUP, type Side } from './battle';
 import { hatch, type Creature, type Kind, type Stroke } from './engine';
 import type { Look } from './looks';
