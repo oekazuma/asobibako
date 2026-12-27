@@ -1,4 +1,4 @@
-import { closest, pushOut, type Seg } from '$lib/segments';
+import { closest, pushOut, type Seg } from '#asobibako/lib/segments.ts';
 
 /**
  * 座標は幅 1・高さ WORLD_H の固定の箱で、y は下向き。画面にはこの箱ごと拡大して収める。

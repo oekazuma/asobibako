@@ -1,9 +1,9 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { sfx } from '$lib/audio.svelte';
-  import { BoardInput } from '$lib/board-input';
-  import type { SoloProps } from '$lib/games';
-  import { animate } from '$lib/loop';
+  import { sfx } from '#asobibako/lib/audio.svelte.ts';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import { createState, step, type CampEvent } from './engine';
   import { CampFx } from './effects';
   import Hud from './Hud.svelte';

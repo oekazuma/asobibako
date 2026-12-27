@@ -1,10 +1,10 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { Seat } from '$lib/net/party.svelte';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import type { Task } from './relay';
 import RelayPlay from './RelayPlay.svelte';
 
-vi.mock('$lib/audio.svelte', () => ({ wake: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ wake: () => {} }));
 
 function show(task: Task, done: Seat[] = []) {
   const view = { phase: 'play', step: 0, steps: task.kind === 'wait' ? 0 : 4, left: 40, done };

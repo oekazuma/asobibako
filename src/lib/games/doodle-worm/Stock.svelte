@@ -1,7 +1,7 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import Sheet from '$lib/components/Sheet.svelte';
-  import { saveImage } from '$lib/share';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import Sheet from '#asobibako/lib/components/Sheet.svelte';
+  import { saveImage } from '#asobibako/lib/share.ts';
   import type { Look } from './looks';
   import Medal from './Medal.svelte';
   import { picture, portrait } from './paint';

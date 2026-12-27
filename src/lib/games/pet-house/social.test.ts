@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { Rng } from '$lib/levels';
+import { Rng } from '#asobibako/lib/levels.ts';
 import { command, createActor, think, throwToy, type Actor, type BehaviorEvent, type WorldView } from './behavior';
 import { NATURAL_ROOM } from './decor';
 import { adopt, newSave, type Pet } from './engine';

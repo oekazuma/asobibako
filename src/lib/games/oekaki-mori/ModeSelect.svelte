@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import type { Party } from '$lib/net/party.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { Party } from '#asobibako/lib/net/party.svelte.ts';
   import type { Chars, Length, Mode } from './engine';
 
   let {

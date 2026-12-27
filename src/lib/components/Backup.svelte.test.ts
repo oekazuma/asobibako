@@ -1,6 +1,6 @@
 import { flushSync, mount, tick, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { MAX_BYTES } from '$lib/backup';
+import { MAX_BYTES } from '#asobibako/lib/backup.ts';
 import Backup from './Backup.svelte';
 
 const reload = vi.fn();

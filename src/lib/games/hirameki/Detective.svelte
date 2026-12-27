@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
 
   /** think は虫めがねをゆらして考えている。dots は吹き出しの「…」の数 */
   let { mood, dots = 0 }: { mood: 'think' | 'happy' | 'sad'; dots?: number } = $props();

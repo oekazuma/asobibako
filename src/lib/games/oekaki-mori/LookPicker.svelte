@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { LOOKS, type Look } from './looks';
 
   let { look, onlook }: { look?: string; onlook: (look: Look) => void } = $props();

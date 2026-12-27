@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import Icon from '$lib/components/Icon.svelte';
-  import type { SoloProps } from '$lib/games';
-  import { animate } from '$lib/loop';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import { BathPlay } from './bath.svelte';
   import BathHud from './BathHud.svelte';
   import { BREEDS } from './breeds';

@@ -1,4 +1,4 @@
-import { pushOut, type Seg } from '$lib/segments';
+import { pushOut, type Seg } from '#asobibako/lib/segments.ts';
 
 type P = { x: number; y: number };
 export type Ball = { x: number; y: number; r: number };

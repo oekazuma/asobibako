@@ -2,7 +2,13 @@ import { flushSync, mount, unmount } from 'svelte';
 import { describe, expect, it, vi } from 'vitest';
 import Chameleon from './Chameleon.svelte';
 
-vi.mock('$lib/audio.svelte', () => ({ wake: vi.fn(), tone: vi.fn(), sweep: vi.fn(), noise: vi.fn(), sfx: {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({
+  wake: vi.fn(),
+  tone: vi.fn(),
+  sweep: vi.fn(),
+  noise: vi.fn(),
+  sfx: {}
+}));
 vi.mock('./doll', async (orig) => ({
   ...(await orig<typeof import('./doll')>()),
   buildDoll: () => ({ pos: new Float32Array(), idx: new Uint32Array() })

@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { Settle } from '$lib/settle.svelte';
+  import { Settle } from '#asobibako/lib/settle.svelte.ts';
   import Arena from './Arena.svelte';
   import type { Entry } from './arena-draw';
   import BattleMenu, { type Mode } from './BattleMenu.svelte';

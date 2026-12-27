@@ -1,4 +1,4 @@
-import type { Player } from '$lib/player';
+import type { Player } from '#asobibako/lib/player.ts';
 
 /** 真ん中に出る指示。up などは各プレイヤーから見た向きのスワイプ、skull は「さわるな」 */
 export type Command = 'tap' | 'hold' | 'two' | 'up' | 'down' | 'left' | 'right' | 'skull';

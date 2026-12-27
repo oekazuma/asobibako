@@ -1,5 +1,5 @@
 // 動かした絵のずかん。プライベートブラウズなど localStorage が使えない環境では覚えずに動く
-import { remember } from '$lib/last-error';
+import { remember } from '#asobibako/lib/last-error.ts';
 import { bounds, type Point, type Stroke } from './engine';
 
 export const STOCK_KEY = 'asobibako:doodle-worm:stock';

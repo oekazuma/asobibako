@@ -1,6 +1,6 @@
 <script lang="ts">
   import { SvelteMap } from 'svelte/reactivity';
-  import type { Player } from '$lib/player';
+  import type { Player } from '#asobibako/lib/player.ts';
   import type { Orb } from './engine';
 
   let {

@@ -1,14 +1,14 @@
 <script lang="ts">
-  import GameShell from '$lib/components/GameShell.svelte';
-  import SoloShell from '$lib/components/SoloShell.svelte';
-  import type { Net } from '$lib/net/link';
-  import { rememberGame } from '$lib/recent';
+  import GameShell from '#asobibako/lib/components/GameShell.svelte';
+  import SoloShell from '#asobibako/lib/components/SoloShell.svelte';
+  import type { Net } from '#asobibako/lib/net/link.ts';
+  import { rememberGame } from '#asobibako/lib/recent.ts';
 
   let { data } = $props();
 
   let pairing = $state(false);
   // QR の読み取り（jsqr）が大きいので、2 台で遊ぶと決めたときに初めて読み込む
-  let Pairing = $state.raw<typeof import('$lib/net/Pairing.svelte').default>();
+  let Pairing = $state.raw<typeof import('#asobibako/lib/net/Pairing.svelte').default>();
   // 抜けたときに今のつながりと同じものかを比べるので、proxy にしない
   let net = $state.raw<Net>();
 
@@ -22,7 +22,7 @@
   });
 
   async function pair() {
-    Pairing ??= (await import('$lib/net/Pairing.svelte')).default;
+    Pairing ??= (await import('#asobibako/lib/net/Pairing.svelte')).default;
     pairing = true;
   }
 

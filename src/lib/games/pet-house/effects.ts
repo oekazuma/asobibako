@@ -1,5 +1,5 @@
-import { CONFETTI, Floaters, Particles, icon, label } from '$lib/fx';
-import type { IconName } from '$lib/icons';
+import { CONFETTI, Floaters, Particles, icon, label } from '#asobibako/lib/fx.ts';
+import type { IconName } from '#asobibako/lib/icons.ts';
 
 /**
  * 3D の上に重ねる 2D の演出。位置はすべて盤面の中のピクセルで、出した瞬間の画面の位置に置く

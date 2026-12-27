@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 
 /** 埋まりすぎた人の場所の印。赤い下向きの円すいを頭の上に浮かべ、深さを見ずに描いて壁を透かして見せる */
 export class Markers {

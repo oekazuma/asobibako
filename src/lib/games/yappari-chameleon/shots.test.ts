@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { describe, expect, it } from 'vitest';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { layAtlas } from './atlas';
 import { BONES, buildDoll } from './doll';
 import { makeDoll, PoseAnimator } from './doll3d';

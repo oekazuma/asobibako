@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MAX_STEPS } from '$lib/coloring/paint';
+import { MAX_STEPS } from '#asobibako/lib/coloring/paint.ts';
 import { paintBy, paintFrom, recolor, shared, undoBy } from './together';
 
 describe('paintBy', () => {

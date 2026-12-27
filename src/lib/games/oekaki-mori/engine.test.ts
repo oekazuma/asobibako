@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Seat } from '$lib/net/party.svelte';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import {
   answer,
   ANSWER_S,

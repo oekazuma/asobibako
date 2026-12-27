@@ -3,7 +3,7 @@ import { Effects } from './effects';
 import { ownEvent } from './heroes';
 import { addHero, createWorld } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({
   audio: { muted: false },
   toggleMute: () => {},
   bus: () => null,

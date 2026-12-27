@@ -1,4 +1,4 @@
-import { toBoardPoint, TURNED_QUERY } from '$lib/board-input';
+import { toBoardPoint, TURNED_QUERY } from '#asobibako/lib/board-input.ts';
 
 /**
  * 指の位置を、cols × rows の盤のます目の番号（y * cols + x）にする。盤の外なら -1。

@@ -1,9 +1,9 @@
 <script lang="ts">
   import { goto } from '$app/navigation';
   import { resolve } from '$app/paths';
-  import { audio, toggleMute } from '$lib/audio.svelte';
-  import Icon from '$lib/components/Icon.svelte';
-  import type { Party } from '$lib/net/party.svelte';
+  import { audio, toggleMute } from '#asobibako/lib/audio.svelte.ts';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { Party } from '#asobibako/lib/net/party.svelte.ts';
 
   let { party, oninvite }: { party: Party; oninvite: () => void } = $props();
 

@@ -1,6 +1,6 @@
-import type { Song } from '$lib/music/tune';
+import type { Song } from '#asobibako/lib/music/tune.ts';
 
-/** 場面ごとの BGM の楽譜。書き方は $lib/music/tune の Song */
+/** 場面ごとの BGM の楽譜。書き方は #asobibako/lib/music/tune.ts の Song */
 export const SONGS = {
   /** 部屋。オルゴールのワルツ */
   room: {

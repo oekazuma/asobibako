@@ -1,4 +1,4 @@
-import { closest, crosses, pushOut, type Seg } from '$lib/segments';
+import { closest, crosses, pushOut, type Seg } from '#asobibako/lib/segments.ts';
 import { fall, makeLineBody, type Hit, type LineBody } from './line-physics';
 import { fields, toward, type Field } from './nav';
 

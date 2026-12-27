@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { disposeModel, gunModel, MUZZLE } from './gun';
 import type { World } from './world3d';
 

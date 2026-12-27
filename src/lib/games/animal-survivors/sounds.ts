@@ -1,4 +1,4 @@
-import { noise, sweep, tone } from '$lib/audio.svelte';
+import { noise, sweep, tone } from '#asobibako/lib/audio.svelte.ts';
 
 export const sounds = {
   hit: () => noise(25, 0.03),

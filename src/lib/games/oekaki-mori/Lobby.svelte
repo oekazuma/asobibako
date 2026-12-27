@@ -1,8 +1,8 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import Handshake from '$lib/net/Handshake.svelte';
-  import type { Link } from '$lib/net/link';
-  import { MISMATCH, Party, type Seat } from '$lib/net/party.svelte';
+  import Handshake from '#asobibako/lib/net/Handshake.svelte';
+  import type { Link } from '#asobibako/lib/net/link.ts';
+  import { MISMATCH, Party, type Seat } from '#asobibako/lib/net/party.svelte.ts';
   import Face from './Face.svelte';
   import LookPicker from './LookPicker.svelte';
   import { who } from './looks';

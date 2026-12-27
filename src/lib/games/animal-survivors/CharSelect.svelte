@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { audio, toggleMute } from '$lib/audio.svelte';
-  import Icon from '$lib/components/Icon.svelte';
+  import { audio, toggleMute } from '#asobibako/lib/audio.svelte.ts';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { ANIMALS, type AnimalId } from './animals';
   import { ANIMAL_ART } from './art/animals';
   import DailyCard from './DailyCard.svelte';

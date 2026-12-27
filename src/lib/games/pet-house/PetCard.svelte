@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
-  import type { IconName } from '$lib/icons';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { IconName } from '#asobibako/lib/icons.ts';
   import { BREEDS } from './breeds';
   import { daysTogether, hearts, LOW, type Pet } from './engine';
   import type { Stat } from './types';

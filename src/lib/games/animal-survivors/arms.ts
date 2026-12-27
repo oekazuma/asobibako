@@ -7,7 +7,7 @@ import { damageEnemy, type Enemy, type World } from './world';
 import { drainAt } from './unions';
 import { limitStats, type Limit } from './limit';
 import { MIGHT } from './shrines';
-import { closest } from '$lib/segments';
+import { closest } from '#asobibako/lib/segments.ts';
 import { dropFlame, flameAt, growVines, scorch, updateZones, vineAt } from './zones';
 
 export interface Shot {

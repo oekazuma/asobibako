@@ -1,9 +1,9 @@
 import { flushSync, mount, tick, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { Backup } from '$lib/backup';
+import type { Backup } from '#asobibako/lib/backup.ts';
 
 let found: Backup | null = null;
-vi.mock('$lib/mirror', () => ({ peek: () => Promise.resolve(found) }));
+vi.mock('#asobibako/lib/mirror.ts', () => ({ peek: () => Promise.resolve(found) }));
 
 const reload = vi.fn();
 let apps: ReturnType<typeof mount>[] = [];

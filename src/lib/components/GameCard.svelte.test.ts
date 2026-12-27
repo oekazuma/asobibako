@@ -1,8 +1,8 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import type { GameMeta } from '$lib/games';
-import StubGame from '$lib/test/StubGame.svelte';
-import StubHowto from '$lib/test/StubHowto.svelte';
+import type { GameMeta } from '#asobibako/lib/games.ts';
+import StubGame from '#asobibako/lib/test/StubGame.svelte';
+import StubHowto from '#asobibako/lib/test/StubHowto.svelte';
 import GameCard from './GameCard.svelte';
 
 const solo = {

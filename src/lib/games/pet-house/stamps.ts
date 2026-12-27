@@ -1,7 +1,7 @@
 import { contestOf } from './contest';
 import { ROOM_PARTS, ROOM_THEMES, hasDecor } from './decor';
 import { CONTEST_IDS, CONTEST_RANKS, TRICKS, hearts, kindOf, type Save } from './engine';
-import type { IconName } from '$lib/icons';
+import type { IconName } from '#asobibako/lib/icons.ts';
 import type { ContestId } from './types';
 
 /**

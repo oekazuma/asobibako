@@ -14,7 +14,7 @@ import {
   type Input,
   type Level
 } from './move';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { HEIGHT } from './doll';
 import { PETIT } from './referee';
 

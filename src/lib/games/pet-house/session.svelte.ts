@@ -1,4 +1,4 @@
-import { remember } from '$lib/last-error';
+import { remember } from '#asobibako/lib/last-error.ts';
 import type { Activity, ActivityScene, Visit } from './activity';
 import { command, createActor, RESTED, think, type Actor, type WorldView } from './behavior';
 import { Bgm } from './bgm';

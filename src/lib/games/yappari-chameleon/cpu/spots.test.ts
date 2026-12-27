@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { embedded } from '../embed';
 import { levelOf, mansion, placeOf, SIZES, type Piece } from '../mansion/layout';
 import { place, SETS } from '../mansion/props';

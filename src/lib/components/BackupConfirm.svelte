@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Gate, MAX_FAILS } from '$lib/gate.svelte';
-  import { importAll, summarize, type Backup } from '$lib/backup';
+  import { Gate, MAX_FAILS } from '#asobibako/lib/gate.svelte.ts';
+  import { importAll, summarize, type Backup } from '#asobibako/lib/backup.ts';
 
   let {
     pending,

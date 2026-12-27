@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { SvelteSet } from 'svelte/reactivity';
-  import { BoardInput } from '$lib/board-input';
-  import { animate } from '$lib/loop';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import type { AnimalId } from './animals';
   import { draw, fitCanvas, type ViewSize } from './draw';
   import { Effects } from './effects';

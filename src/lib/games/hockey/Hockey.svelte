@@ -1,11 +1,11 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { sfx } from '$lib/audio.svelte';
-  import { BoardInput } from '$lib/board-input';
-  import Pips from '$lib/components/Pips.svelte';
-  import type { GameProps } from '$lib/games';
-  import { animate } from '$lib/loop';
-  import type { Player } from '$lib/player';
+  import { sfx } from '#asobibako/lib/audio.svelte.ts';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import Pips from '#asobibako/lib/components/Pips.svelte';
+  import type { GameProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
+  import type { Player } from '#asobibako/lib/player.ts';
   import { createState, GOAL, MALLET_R, MALLETS_PER_PLAYER, PUCK_R, step, updateMallets } from './engine';
   import Rink from './Rink.svelte';
   import { sounds } from './sounds';

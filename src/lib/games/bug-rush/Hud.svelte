@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Player } from '$lib/player';
+  import type { Player } from '#asobibako/lib/player.ts';
   import { DURATION_S } from './engine';
 
   let { counts, timeLeft }: { counts: Record<Player, number>; timeLeft: number } = $props();

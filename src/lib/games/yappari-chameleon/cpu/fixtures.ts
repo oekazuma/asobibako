@@ -1,4 +1,4 @@
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { SurfacePoint } from './senses';
 import type { Spot } from './spots';
 

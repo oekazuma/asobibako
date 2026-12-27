@@ -1,8 +1,8 @@
-import { bus, wake } from '$lib/audio.svelte';
+import { bus, wake } from '#asobibako/lib/audio.svelte.ts';
 import type { Activity, ActivityHost } from './activity';
 import { SPIN_RATE, type Actor } from './behavior';
-import { SongClock } from '$lib/music/clock';
-import { Tune } from '$lib/music/tune';
+import { SongClock } from '#asobibako/lib/music/clock.ts';
+import { Tune } from '#asobibako/lib/music/tune.ts';
 import { kindOf, trickName, TRICKS, type Pet } from './engine';
 import { ROOM } from './layout';
 import { chart, lessons, Play, type Chart, type Grade, type Result, type RhythmEvent } from './rhythm';

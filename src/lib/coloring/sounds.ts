@@ -1,4 +1,4 @@
-import { tone } from '$lib/audio.svelte';
+import { tone } from '#asobibako/lib/audio.svelte.ts';
 
 export const sounds = {
   fill: () => tone(620 + Math.random() * 240, 90, 'sine', 0.1),

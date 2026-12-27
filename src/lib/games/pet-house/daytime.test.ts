@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { createActor, think, type WorldView } from './behavior';
 import { daylight, greeting, now, phaseOf, weatherOn, type Weather } from './daytime';
-import { Rng } from '$lib/levels';
+import { Rng } from '#asobibako/lib/levels.ts';
 import { adopt, newSave, type Pet } from './engine';
 import { ROOM } from './layout';
 

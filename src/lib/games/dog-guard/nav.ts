@@ -1,4 +1,4 @@
-import { closest, type Seg } from '$lib/segments';
+import { closest, type Seg } from '#asobibako/lib/segments.ts';
 
 const CELL = 0.0125;
 

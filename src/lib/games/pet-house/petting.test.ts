@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { describe, expect, it } from 'vitest';
-import { Rng } from '$lib/levels';
+import { Rng } from '#asobibako/lib/levels.ts';
 import { command, createActor, think, type BehaviorEvent, type WorldView } from './behavior';
 import { adopt, newSave, stroke, type Pet } from './engine';
 import { LAYOUTS } from './layout';

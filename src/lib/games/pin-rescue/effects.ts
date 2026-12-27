@@ -1,5 +1,5 @@
-import { sfx } from '$lib/audio.svelte';
-import { CONFETTI, Floaters, Particles, Shake } from '$lib/fx';
+import { sfx } from '#asobibako/lib/audio.svelte.ts';
+import { CONFETTI, Floaters, Particles, Shake } from '#asobibako/lib/fx.ts';
 import { needed, type GameState, type Kind } from './engine';
 import { sounds } from './sounds';
 

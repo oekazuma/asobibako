@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Seat } from '$lib/net/party.svelte';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import { Match, MODES, nameOf, winnerText } from './match.svelte';
 import { DEFAULTS, newMatch, PREVIEW, view, type View } from './referee';
 

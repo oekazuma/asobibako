@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { summarize, type Backup } from '$lib/backup';
-  import { peek } from '$lib/mirror';
+  import { summarize, type Backup } from '#asobibako/lib/backup.ts';
+  import { peek } from '#asobibako/lib/mirror.ts';
   import Icon from './Icon.svelte';
   import BackupConfirm from './BackupConfirm.svelte';
 

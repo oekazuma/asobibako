@@ -78,6 +78,8 @@ bomb-relay と hockey は物理があるのでループで動かす。ルール�
 
 ## 規約
 
+`src/` のファイルは、`package.json` の `imports` に定義した `#asobibako/`（`src/` を指す）で参照し、`#asobibako/lib/fx.ts` のように拡張子まで書く（`.svelte.ts` も省かない）。`$lib` は使わない（ESLint が落とす。`import()` と `vi.mock()` の文字列は見ないので、自分で気をつける）。近くのファイルは拡張子なしの相対パスでよい。
+
 svelte-vitals は `svelte-vitals.config.ts` の方針（個人用・noindex なので共有向け SEO 規則はオフ、`src/lib/*` は kebab-case、全ページに `<main>`、`failOn: 'warning'`）で動く。markuplint は `pnpm lint` の中で `src/**/*.svelte` と `src/app.html` を検査する（警告も失敗扱い）。外している規則とその理由は `.markuplintrc.jsonc` のコメントにある。
 
 使わせてもらったものとライセンスは `/about` の「つかわせて もらったもの」と `static/licenses.txt` に書く。依存やモデルを足したら両方に足す。依存は `pnpm-workspace.yaml` の catalog で一元管理し（`minimumReleaseAge` あり）、Renovate が minor/patch を自動マージする。CI（`.github/workflows/ci.yml`）は PR では lint（+ svelte-vitals 全体スキャン）/ check / test / build を並列に、`main` への push では build を除く 3 つを回す（ビルドと配信は `deploy.yml` で、ビルドの前に `pnpm check` と `pnpm test:run` を通す）。

@@ -1,4 +1,4 @@
-import { lerp } from '$lib/levels';
+import { lerp } from '#asobibako/lib/levels.ts';
 import type { Level } from './engine';
 
 const HERO_Y = 1.335;

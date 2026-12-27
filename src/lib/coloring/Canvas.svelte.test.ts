@@ -6,7 +6,7 @@ import { label, SIZE } from './regions';
 // 本物の描き方は canvas の描画が要るので、描くところだけ差し替える
 const { fillImage } = vi.hoisted(() => ({ fillImage: vi.fn() }));
 vi.mock('./art', () => ({ compose: () => {}, fillImage }));
-vi.mock('$lib/audio.svelte', () => ({ wake: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ wake: () => {} }));
 
 /** 真ん中に縦の線を引いた線画。左と右で別の場所になる */
 function halves() {

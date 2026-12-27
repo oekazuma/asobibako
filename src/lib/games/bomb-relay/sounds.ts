@@ -1,4 +1,4 @@
-import { noise, sweep, tone } from '$lib/audio.svelte';
+import { noise, sweep, tone } from '#asobibako/lib/audio.svelte.ts';
 
 export const sounds = {
   /** 脈に合わせて鳴らす。熱いほど高く速くなるので、見ていなくても危なさが伝わる */

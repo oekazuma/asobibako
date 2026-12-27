@@ -1,4 +1,4 @@
-import type { Shape, V3 } from '$lib/sculpt';
+import type { Shape, V3 } from '#asobibako/lib/sculpt.ts';
 import type { BreedId, Kind } from './types';
 
 /**

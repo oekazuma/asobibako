@@ -1,13 +1,15 @@
 import { flushSync, mount, tick, unmount } from 'svelte';
 import { describe, expect, it, vi } from 'vitest';
-import type { Link } from '$lib/net/link';
-import type { Seat } from '$lib/net/party.svelte';
+import type { Link } from '#asobibako/lib/net/link.ts';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import Invite from './Invite.svelte';
 
 type Shake = { onlink: (link: Link) => Promise<void>; onfail: (text: string) => void };
 const shakes = vi.hoisted(() => [] as Shake[]);
 // QR とカメラの手順は描かず、渡された口だけを控える
-vi.mock('$lib/net/Handshake.svelte', () => ({ default: (_: unknown, props: Shake) => void shakes.push(props) }));
+vi.mock('#asobibako/lib/net/Handshake.svelte', () => ({
+  default: (_: unknown, props: Shake) => void shakes.push(props)
+}));
 
 function show(onlink: (link: Link) => Promise<Seat | null | 'mismatch'> = vi.fn()) {
   shakes.length = 0;

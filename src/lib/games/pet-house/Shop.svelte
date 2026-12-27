@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import type { RoomLook } from './decor';
   import DecorShop from './DecorShop.svelte';
   import { SHOP, type Save, type ShopItem } from './engine';

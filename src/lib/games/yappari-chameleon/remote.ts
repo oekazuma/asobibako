@@ -1,6 +1,6 @@
 import * as THREE from 'three';
-import { Timeline } from '$lib/net/timeline';
-import type { V3 } from '$lib/sculpt';
+import { Timeline } from '#asobibako/lib/net/timeline.ts';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { RGB } from './color';
 import { PoseAnimator, type DollRig } from './doll3d';
 import { Glow, type Shine } from './glow';

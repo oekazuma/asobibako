@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
-  import Icon from '$lib/components/Icon.svelte';
-  import type { IconName } from '$lib/icons';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { IconName } from '#asobibako/lib/icons.ts';
   import type { Play } from './play.svelte';
   import QuitConfirm from './QuitConfirm.svelte';
   import './round-button.css';

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import Icon from '$lib/components/Icon.svelte';
-  import type { SoloProps } from '$lib/games';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
   import { isRight } from './engine';
   import { Entry } from './entry.svelte';
   import Frame, { framed } from './Frame.svelte';

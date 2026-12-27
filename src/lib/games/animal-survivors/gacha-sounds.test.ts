@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 
 const calls: string[] = [];
-vi.mock('$lib/audio.svelte', () => ({
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({
   tone: () => calls.push('tone'),
   sweep: () => calls.push('sweep'),
   noise: () => calls.push('noise')

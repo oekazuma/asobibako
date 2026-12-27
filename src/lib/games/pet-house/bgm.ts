@@ -1,11 +1,11 @@
-import { bus } from '$lib/audio.svelte';
-import { AHEAD, FADE, playStep, ramp, scoreOf } from '$lib/music/tune';
-import { bgmOut } from '$lib/music/synth';
+import { bus } from '#asobibako/lib/audio.svelte.ts';
+import { AHEAD, FADE, playStep, ramp, scoreOf } from '#asobibako/lib/music/tune.ts';
+import { bgmOut } from '#asobibako/lib/music/synth.ts';
 import { SONGS, type SongId } from './songs';
 import type { Scene } from './types';
 
 /**
- * 場面ごとの BGM。音声ファイルは使わず、songs.ts の楽譜を $lib/music の楽器の音で鳴らす。
+ * 場面ごとの BGM。音声ファイルは使わず、songs.ts の楽譜を src/lib/music の楽器の音で鳴らす。
  * Session が毎フレーム tick() を呼び、AudioContext の時計で AHEAD 秒先までの音を予約する
  * （タイマーで 1 音ずつ鳴らすと、描画が重いフレームで拍がよれる）
  */

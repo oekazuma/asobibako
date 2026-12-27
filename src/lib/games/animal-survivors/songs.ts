@@ -1,6 +1,6 @@
-import type { Song } from '$lib/music/tune';
+import type { Song } from '#asobibako/lib/music/tune.ts';
 
-/** 画面ごとの BGM。書き方は $lib/music/tune の Song。効果音が聞こえるよう gain は小さめ */
+/** 画面ごとの BGM。書き方は #asobibako/lib/music/tune.ts の Song。効果音が聞こえるよう gain は小さめ */
 export const SONGS: Record<
   'menu' | 'field' | 'grave' | 'snow' | 'volcano' | 'coast' | 'city' | 'grove' | 'boss',
   { song: Song; bpm: number; gain: number }

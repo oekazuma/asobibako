@@ -4,7 +4,7 @@ import type { Ink } from './strokes';
 import BoardHarness from './test/BoardHarness.svelte';
 
 // 指を置くと音を起こすが、テストの環境には AudioContext が無い
-vi.mock('$lib/audio.svelte', () => ({ wake: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ wake: () => {} }));
 
 describe('Board', () => {
   afterEach(() => {

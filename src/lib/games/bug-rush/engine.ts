@@ -1,4 +1,4 @@
-import { sideOf, type Player } from '$lib/player';
+import { sideOf, type Player } from '#asobibako/lib/player.ts';
 
 export type BugKind = 'bug' | 'beetle';
 

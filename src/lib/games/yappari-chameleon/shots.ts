@@ -1,4 +1,4 @@
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { BONES, dollShapes, JOINTS, PARENT, type Bone } from './doll';
 import { RADIUS, type Cling, type Level, type Ramp } from './move';
 import { poseById, STAND, type Pose } from './poses';

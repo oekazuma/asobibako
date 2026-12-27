@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Player } from '$lib/player';
+  import type { Player } from '#asobibako/lib/player.ts';
 
   /** corner: 辺の中央ではなく、各プレイヤーから見て左の隅に寄せる（辺の中央をゴールなどに使うゲーム向け） */
   let {

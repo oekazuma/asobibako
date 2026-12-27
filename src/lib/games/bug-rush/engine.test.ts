@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { sideOf } from '$lib/player';
+import { sideOf } from '#asobibako/lib/player.ts';
 import { bugAt, BUG_R, counts, createState, DURATION_S, RUSH_S, step, tap, type Bug, type GameState } from './engine';
 
 const place = (state: GameState, kind: Bug['kind'], x: number, y: number): Bug => {

@@ -11,7 +11,7 @@ vi.mock('./doll3d', () => ({
   restHit: () => ({ p: [0, 1, 0], n: [0, 0, 1] })
 }));
 
-vi.mock('$lib/audio.svelte', () => ({
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({
   tone: vi.fn(),
   sweep: vi.fn(),
   noise: vi.fn(),
@@ -65,7 +65,7 @@ function clinging() {
 }
 
 const sprayed = async () => {
-  const { noise } = await import('$lib/audio.svelte');
+  const { noise } = await import('#asobibako/lib/audio.svelte.ts');
   return vi.mocked(noise);
 };
 
@@ -334,7 +334,7 @@ describe('Play', () => {
   });
 
   it('隠れタイムの時計は 60 秒から減り、0 で止まって 1 度だけ知らせる', async () => {
-    const { sfx } = await import('$lib/audio.svelte');
+    const { sfx } = await import('#asobibako/lib/audio.svelte.ts');
     const p = new Play(fakeWorld(), 70);
     vi.mocked(sfx.finish).mockClear();
     p.startTimer();

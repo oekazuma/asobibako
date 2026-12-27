@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { games } from '$lib/games';
+import { games } from '#asobibako/lib/games.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 export const entries: EntryGenerator = () => games.map((game) => ({ id: game.id }));

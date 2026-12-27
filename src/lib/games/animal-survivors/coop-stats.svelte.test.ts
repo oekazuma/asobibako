@@ -7,7 +7,7 @@ import { emptyRecords } from './records';
 import Result from './Result.svelte';
 import { addHero, createWorld, summary, type CoopRun } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {}, bus: () => null }));
 
 const run = (over: Partial<CoopRun> = {}): CoopRun => ({
   me: 0,

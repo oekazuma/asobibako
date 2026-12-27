@@ -12,7 +12,7 @@
 
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import { capture } from '$lib/board-input';
+  import { capture } from '#asobibako/lib/board-input.ts';
   import { cellAt } from './cell';
   import { connectOk } from './engine';
   import { sounds } from './sounds';

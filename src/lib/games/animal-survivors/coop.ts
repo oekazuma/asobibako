@@ -1,5 +1,5 @@
-import type { Message } from '$lib/net/link';
-import type { Party } from '$lib/net/party.svelte';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Party } from '#asobibako/lib/net/party.svelte.ts';
 import { ANIMALS, type AnimalId } from './animals';
 import type { AchievementDef } from './achievements';
 import { openChest, type Reward } from './chest';
@@ -10,7 +10,7 @@ import { Prompts } from './prompts.svelte';
 import { apply, choices, isFiller, type Choice } from './choices';
 import { keyOf, parseKey, type GearKey } from './gear';
 import { applySnap, COOP_VERSION, lerpSnap, makeSnap, type Snap } from './snap';
-import { Timeline } from '$lib/net/timeline';
+import { Timeline } from '#asobibako/lib/net/timeline.ts';
 import { NEVER, pressLink } from './link';
 import type { Ranks } from './upgrades';
 import { holdInRing } from './fairy';

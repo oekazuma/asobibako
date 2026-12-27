@@ -1,9 +1,9 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
   import { resolve } from '$app/paths';
-  import { audio, toggleMute, wake } from '$lib/audio.svelte';
-  import Icon from '$lib/components/Icon.svelte';
-  import { MISMATCH, type Party, type Seat } from '$lib/net/party.svelte';
+  import { audio, toggleMute, wake } from '#asobibako/lib/audio.svelte.ts';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import { MISMATCH, type Party, type Seat } from '#asobibako/lib/net/party.svelte.ts';
   import type { Chars, Length, Mode } from './engine';
   import Invite from './Invite.svelte';
   import Lobby from './Lobby.svelte';

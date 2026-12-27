@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Player } from '$lib/player';
+  import type { Player } from '#asobibako/lib/player.ts';
   import { BOMB_R } from './engine';
 
   /** 位置・脈・熱はゲームループが毎フレーム el に直接書く。Svelte が扱うのは持ち主と有無だけ */

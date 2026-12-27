@@ -1,4 +1,4 @@
-import { remember } from '$lib/last-error';
+import { remember } from '#asobibako/lib/last-error.ts';
 import { BREED_IDS, BREEDS } from './breeds';
 import type { AccessoryId, BreedId, ContestId, FoodId, Kind, PetAction, Stat, ToyId, TrickId } from './types';
 import {

@@ -2,8 +2,8 @@
   import { onMount } from 'svelte';
   import { version } from '$app/environment';
   import { updated } from '$app/state';
-  import { updateApp } from '$lib/pwa';
-  import { forget, recall, type LastError } from '$lib/last-error';
+  import { updateApp } from '#asobibako/lib/pwa.ts';
+  import { forget, recall, type LastError } from '#asobibako/lib/last-error.ts';
 
   // version は「ビルド時刻(ms)-git の短いハッシュ」（vite.config.ts）
   const [stamp, hash = ''] = version.split('-');

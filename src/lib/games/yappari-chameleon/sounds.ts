@@ -1,5 +1,5 @@
-import { bus, noise, sfx, sweep, tone } from '$lib/audio.svelte';
-import type { V3 } from '$lib/sculpt';
+import { bus, noise, sfx, sweep, tone } from '#asobibako/lib/audio.svelte.ts';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 
 /** rel は聞く人のカメラから見た位置（右が +x、前が −z） */
 function whistle(rel: V3): void {

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Link } from '$lib/net/link';
+  import type { Link } from '#asobibako/lib/net/link.ts';
   import { handshake } from './handshake-hold';
 
   // 本物の QR の手順はカメラと WebRTC が要るので、つながったことにする口だけをテストへ渡す

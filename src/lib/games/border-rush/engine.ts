@@ -1,4 +1,4 @@
-import type { Player } from '$lib/player';
+import type { Player } from '#asobibako/lib/player.ts';
 
 export type OrbKind = 'tap' | 'hold' | 'contest';
 

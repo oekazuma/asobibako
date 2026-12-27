@@ -1,11 +1,11 @@
 import { describe, expect, it, vi } from 'vitest';
 
-vi.mock('$lib/audio.svelte', () => ({ sink: () => undefined }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ sink: () => undefined }));
 
 const { SFX } = await import('./sounds');
 const { CONTEST_SFX } = await import('./contest-sounds');
-const { INSTRUMENTS, renderNote } = await import('$lib/music/instruments');
-const { RATE } = await import('$lib/music/synth');
+const { INSTRUMENTS, renderNote } = await import('#asobibako/lib/music/instruments.ts');
+const { RATE } = await import('#asobibako/lib/music/synth.ts');
 
 /** 作ったノードの数と、書いた波形と、鳴らした大きさだけを覚える AudioContext の代わり */
 function fakeContext() {

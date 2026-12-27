@@ -1,4 +1,4 @@
-import type { Player } from '$lib/player';
+import type { Player } from '#asobibako/lib/player.ts';
 
 /**
  * 座標は x が盤面の幅、y が高さに対する 0..1。

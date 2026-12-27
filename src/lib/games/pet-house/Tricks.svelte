@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { kindOf, trickName, trickSteps, tricksFor, type Pet } from './engine';
   import type { TrickId } from './types';
 

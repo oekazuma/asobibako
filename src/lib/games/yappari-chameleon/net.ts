@@ -1,6 +1,6 @@
-import type { Message } from '$lib/net/link';
-import type { Seat } from '$lib/net/party.svelte';
-import type { V3 } from '$lib/sculpt';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { Cling } from './move';
 import type { Dab, PaintLog } from './paint';
 

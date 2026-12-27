@@ -1,4 +1,4 @@
-import type { IconName } from '$lib/icons';
+import type { IconName } from '#asobibako/lib/icons.ts';
 
 /** 図の部品。{@html} を使わずに描けるよう、SVG の要素名と属性をそのまま持つ */
 export interface Shape {

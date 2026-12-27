@@ -1,4 +1,4 @@
-import type { Seat } from '$lib/net/party.svelte';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
 import { fit, GRACE_S, LENGTHS, type Chars, type Length } from './engine';
 import { apply, isInk, type Stroke } from './strokes';
 

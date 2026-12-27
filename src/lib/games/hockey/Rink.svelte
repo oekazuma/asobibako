@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Player } from '$lib/player';
+  import type { Player } from '#asobibako/lib/player.ts';
   import { GOAL_W } from './engine';
 
   /** flash は得点のたびに増える数。scorer はそのとき点を取った側 */

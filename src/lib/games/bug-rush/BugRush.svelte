@@ -1,11 +1,11 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { sfx } from '$lib/audio.svelte';
-  import { BoardInput } from '$lib/board-input';
-  import { Particles } from '$lib/fx';
-  import type { GameProps } from '$lib/games';
-  import { animate } from '$lib/loop';
-  import type { Player } from '$lib/player';
+  import { sfx } from '#asobibako/lib/audio.svelte.ts';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import { Particles } from '#asobibako/lib/fx.ts';
+  import type { GameProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
+  import type { Player } from '#asobibako/lib/player.ts';
   import { bugAt, counts, createState, RUSH_S, step, tap } from './engine';
   import Hud from './Hud.svelte';
   import { paint } from './paint';

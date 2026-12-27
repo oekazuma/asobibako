@@ -1,4 +1,4 @@
-import { ICONS, type IconName } from '$lib/icons';
+import { ICONS, type IconName } from '#asobibako/lib/icons.ts';
 import type { Shape } from './types';
 
 type Attrs = Record<string, string | number>;
@@ -56,7 +56,7 @@ export const text = (x: number, y: number, t: string, size = 14, a: Attrs = {}):
 
 export const g = (transform: string, ...c: Shape[]): Shape => ({ el: 'g', a: { transform }, c });
 
-/** $lib/icons のアイコンを (cx, cy) を真ん中に size の大きさで置く */
+/** #asobibako/lib/icons.ts のアイコンを (cx, cy) を真ん中に size の大きさで置く */
 export const icon = (name: IconName, cx: number, cy: number, size: number): Shape =>
   g(
     `translate(${cx - size / 2} ${cy - size / 2}) scale(${size / 24})`,

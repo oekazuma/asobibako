@@ -1,7 +1,7 @@
 import type { ClientInit, HandleClientError } from '@sveltejs/kit';
-import { remember } from '$lib/last-error';
-import { restoreIfEmpty } from '$lib/mirror';
-import { migrateStorage } from '$lib/storage-migrate';
+import { remember } from '#asobibako/lib/last-error.ts';
+import { restoreIfEmpty } from '#asobibako/lib/mirror.ts';
+import { migrateStorage } from '#asobibako/lib/storage-migrate.ts';
 
 export const handleError: HandleClientError = ({ error, message }) => {
   remember(error instanceof Error ? error.message : message);

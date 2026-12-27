@@ -1,5 +1,5 @@
-import { wake } from '$lib/audio.svelte';
-import { animate } from '$lib/loop';
+import { wake } from '#asobibako/lib/audio.svelte.ts';
+import { animate } from '#asobibako/lib/loop.ts';
 import { layAtlas } from './atlas';
 import { buildDoll } from './doll';
 import { makeDoll, type DollRig } from './doll3d';

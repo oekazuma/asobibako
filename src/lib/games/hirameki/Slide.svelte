@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import { capture, toBoardPoint, TURNED_QUERY } from '$lib/board-input';
+  import { capture, toBoardPoint, TURNED_QUERY } from '#asobibako/lib/board-input.ts';
   import { slide, slideDone } from './engine';
   import { sounds } from './sounds';
   import type { Block, SlideQ } from './types';

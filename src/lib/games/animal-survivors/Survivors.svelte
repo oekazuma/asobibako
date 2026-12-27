@@ -1,9 +1,9 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import type { SoloProps } from '$lib/games';
-  import { bus } from '$lib/audio.svelte';
-  import { Loop } from '$lib/music/loop';
-  import { Settle } from '$lib/settle.svelte';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { bus } from '#asobibako/lib/audio.svelte.ts';
+  import { Loop } from '#asobibako/lib/music/loop.ts';
+  import { Settle } from '#asobibako/lib/settle.svelte.ts';
   import type { AchievementDef } from './achievements';
   import type { AnimalId } from './animals';
   import { openArcana } from './arcana';

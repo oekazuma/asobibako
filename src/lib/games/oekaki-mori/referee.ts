@@ -1,6 +1,6 @@
-import { animate } from '$lib/loop';
-import type { Message } from '$lib/net/link';
-import type { Party, Seat } from '$lib/net/party.svelte';
+import { animate } from '#asobibako/lib/loop.ts';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Party, Seat } from '#asobibako/lib/net/party.svelte.ts';
 import {
   answer,
   buzz,

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Icon from '$lib/components/Icon.svelte';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
   import { BREEDS } from './breeds';
   import type { Plaza } from './plaza.svelte';
   import type { BreedId } from './types';

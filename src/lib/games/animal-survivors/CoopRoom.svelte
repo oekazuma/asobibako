@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import Handshake from '$lib/net/Handshake.svelte';
-  import type { Link } from '$lib/net/link';
-  import { MISMATCH, Party } from '$lib/net/party.svelte';
+  import Handshake from '#asobibako/lib/net/Handshake.svelte';
+  import type { Link } from '#asobibako/lib/net/link.ts';
+  import { MISMATCH, Party } from '#asobibako/lib/net/party.svelte.ts';
   import type { AnimalId } from './animals';
   import { openArcana } from './arcana';
   import Back from './Back.svelte';

@@ -1,4 +1,4 @@
-import type { IconName } from '$lib/icons';
+import type { IconName } from '#asobibako/lib/icons.ts';
 import type { RoomPart, RoomTheme } from './decor';
 import type { FoodId, ToyId } from './types';
 

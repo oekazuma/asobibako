@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { embedded } from './embed';
 import type { Cling, Level } from './move';
 import { AIM, poseById, POSES, STAND } from './poses';

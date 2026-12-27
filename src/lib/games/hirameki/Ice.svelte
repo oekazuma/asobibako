@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import Icon from '$lib/components/Icon.svelte';
-  import { capture, toBoardPoint, TURNED_QUERY } from '$lib/board-input';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import { capture, toBoardPoint, TURNED_QUERY } from '#asobibako/lib/board-input.ts';
   import { iceDone, iceSlide } from './engine';
   import { sounds } from './sounds';
   import type { IceQ, Point } from './types';

@@ -1,4 +1,4 @@
-import type { Message } from '$lib/net/link';
+import type { Message } from '#asobibako/lib/net/link.ts';
 
 interface Sheet {
   /** 配った線画の知らせ。まだ配っていなければ null */

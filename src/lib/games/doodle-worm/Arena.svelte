@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { BoardInput } from '$lib/board-input';
-  import { CONFETTI, label } from '$lib/fx';
-  import { animate } from '$lib/loop';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import { CONFETTI, label } from '#asobibako/lib/fx.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import { drawFighter, Effects, fighter, fighterSize, hop, spots, type Entry, type Info } from './arena-draw';
   import { Cheerer, Fight, GUARD_COOL, MOVES, stats, type FightEvent } from './battle';
   import CheerPanel from './CheerPanel.svelte';

@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Component } from 'svelte';
-  import type { Player } from '$lib/player';
+  import type { Player } from '#asobibako/lib/player.ts';
 
   let {
     name,

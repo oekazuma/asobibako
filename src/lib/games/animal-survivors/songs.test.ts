@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { score } from '$lib/music/tune';
+import { score } from '#asobibako/lib/music/tune.ts';
 import { SONGS } from './songs';
 
 describe('BGM の楽譜', () => {

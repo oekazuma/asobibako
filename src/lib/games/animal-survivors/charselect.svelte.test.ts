@@ -5,7 +5,7 @@ import CharSelect from './CharSelect.svelte';
 import { emptyRecords, parseRecords, record } from './records';
 import { createWorld, summary } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {} }));
 
 function show(records = emptyRecords()) {
   const picked: string[] = [];

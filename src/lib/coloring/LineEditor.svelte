@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { BoardInput } from '$lib/board-input';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
   import type { Edit } from './edits';
   import { SIZE } from './regions';
 

@@ -1,5 +1,5 @@
-import type { Seat } from '$lib/net/party.svelte';
-import type { V3 } from '$lib/sculpt';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { Box, Cling } from '../move';
 import type { Light, Piece, Slab } from './layout';
 

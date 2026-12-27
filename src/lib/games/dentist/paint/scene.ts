@@ -1,4 +1,4 @@
-import { icon } from '$lib/fx';
+import { icon } from '#asobibako/lib/fx.ts';
 import type { Advice } from '../advice';
 import { TRASH, type ToolId } from '../engine';
 import { LINE, LW, ink } from './style';

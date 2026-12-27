@@ -5,7 +5,7 @@ import Stock from './Stock.svelte';
 import type { Doodle } from './stock';
 
 const saveImage = vi.fn();
-vi.mock('$lib/share', () => ({ saveImage: (...args: unknown[]) => saveImage(...args) }));
+vi.mock('#asobibako/lib/share.ts', () => ({ saveImage: (...args: unknown[]) => saveImage(...args) }));
 vi.mock('./paint', () => ({
   portrait: () => 'data:image/png;base64,AA==',
   picture: () => 'data:image/png;base64,BB=='

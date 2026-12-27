@@ -7,7 +7,7 @@ import { emptyRecords } from './records';
 import Result from './Result.svelte';
 import { createWorld, summary } from './world';
 
-vi.mock('$lib/audio.svelte', () => ({ audio: { muted: false }, toggleMute: () => {} }));
+vi.mock('#asobibako/lib/audio.svelte.ts', () => ({ audio: { muted: false }, toggleMute: () => {} }));
 
 const daily: DailyData = {
   date: '2026-10-03',

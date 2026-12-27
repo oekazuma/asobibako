@@ -1,7 +1,7 @@
-import type { Message } from '$lib/net/link';
-import type { Seat } from '$lib/net/party.svelte';
-import { Timeline } from '$lib/net/timeline';
-import type { V3 } from '$lib/sculpt';
+import type { Message } from '#asobibako/lib/net/link.ts';
+import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
+import { Timeline } from '#asobibako/lib/net/timeline.ts';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import { embedded } from './embed';
 import { onPodium } from './mansion/lobby';
 import type { Level } from './move';

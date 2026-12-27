@@ -1,4 +1,4 @@
-import { sweep, tone } from '$lib/audio.svelte';
+import { sweep, tone } from '#asobibako/lib/audio.svelte.ts';
 
 export const sounds = {
   go: () => tone(1320, 120, 'square', 0.08),

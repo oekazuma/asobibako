@@ -1,5 +1,5 @@
-import { BoardInput } from '$lib/board-input';
-import { velocity } from '$lib/fingers';
+import { BoardInput } from '#asobibako/lib/board-input.ts';
+import { velocity } from '#asobibako/lib/fingers.ts';
 import type { Session } from './session.svelte';
 
 /**

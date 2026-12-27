@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount, untrack } from 'svelte';
-  import { BoardInput } from '$lib/board-input';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
   import { compose, fillImage, type Art } from './art';
   import { regionAt, SIZE, type Regions } from './regions';
   import { FULL, pinch, toContent, type View } from './zoom';

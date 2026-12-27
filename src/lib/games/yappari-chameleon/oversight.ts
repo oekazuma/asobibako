@@ -1,4 +1,4 @@
-import type { V3 } from '$lib/sculpt';
+import type { V3 } from '#asobibako/lib/sculpt.ts';
 import type { Level } from './move';
 import type { Me } from './net';
 import { poseById } from './poses';

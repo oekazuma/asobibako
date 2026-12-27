@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte';
-  import { capture, toBoardPoint, TURNED_QUERY } from '$lib/board-input';
-  import { animate } from '$lib/loop';
+  import { capture, toBoardPoint, TURNED_QUERY } from '#asobibako/lib/board-input.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
   import GachaHint from './GachaHint.svelte';
   import GachaList from './GachaList.svelte';
   import { closing, handleDelta, makeShow, skip, tap, tick, turn, type Phase, type Show } from './gacha-show';

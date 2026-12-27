@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import type { Seat } from '$lib/net/party.svelte';
+  import type { Seat } from '#asobibako/lib/net/party.svelte.ts';
   import type { Stroke } from './strokes';
 
   export interface Miss {
@@ -17,7 +17,7 @@
 </script>
 
 <script lang="ts">
-  import { saveImage } from '$lib/share';
+  import { saveImage } from '#asobibako/lib/share.ts';
   import { album } from './album';
   import Board from './Board.svelte';
   import type { View } from './engine';

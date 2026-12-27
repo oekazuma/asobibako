@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { sideOf } from '$lib/player';
+import { sideOf } from '#asobibako/lib/player.ts';
 import { BOMB_R, CATCH_R, createState, FUSE_MAX, moveHeld, step, throwBomb, tryCatch, type GameState } from './engine';
 
 const fixed = (v: number) => () => v;

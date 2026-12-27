@@ -1,11 +1,11 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { sfx } from '$lib/audio.svelte';
-  import { BoardInput } from '$lib/board-input';
-  import type { SoloProps } from '$lib/games';
-  import { animate } from '$lib/loop';
-  import Icon from '$lib/components/Icon.svelte';
-  import { CONFETTI, Floaters, Particles, Shake } from '$lib/fx';
+  import { sfx } from '#asobibako/lib/audio.svelte.ts';
+  import { BoardInput } from '#asobibako/lib/board-input.ts';
+  import type { SoloProps } from '#asobibako/lib/games.ts';
+  import { animate } from '#asobibako/lib/loop.ts';
+  import Icon from '#asobibako/lib/components/Icon.svelte';
+  import { CONFETTI, Floaters, Particles, Shake } from '#asobibako/lib/fx.ts';
   import { createState, foes, steer, step, type RunEvent } from './engine';
   import { paint, project, signed } from './paint';
   import { sounds } from './sounds';

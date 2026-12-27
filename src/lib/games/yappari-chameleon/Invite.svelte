@@ -1,7 +1,7 @@
 <script lang="ts">
-  import Handshake from '$lib/net/Handshake.svelte';
-  import type { Link } from '$lib/net/link';
-  import { MISMATCH, type Seat } from '$lib/net/party.svelte';
+  import Handshake from '#asobibako/lib/net/Handshake.svelte';
+  import type { Link } from '#asobibako/lib/net/link.ts';
+  import { MISMATCH, type Seat } from '#asobibako/lib/net/party.svelte.ts';
   import { nameOf } from './match.svelte';
 
   let {
